@@ -1,0 +1,905 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <title>Golden Time Celebrations | Luxury Wedding &amp; Convention Hall, Mysuru</title>
+  <meta name="description" content="Golden Time Celebrations in Mysuru — an architectural luxury wedding and convention hall. Explore exclusive Wedding &amp; Muhurtham packages, Celebration Hall, Dining, Facilities, and Booking Enquiries." />
+  <meta property="og:title" content="Golden Time Celebrations | Luxury Wedding &amp; Convention Hall, Mysuru" />
+  <meta property="og:description" content="Where Forever Begins. Explore exclusive wedding packages, sunlit spaces, and guided venue visits in Mysuru." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/media/fallback/seo.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="assets/media/fallback/seo.svg" />
+  <link id="site-favicon" rel="icon" type="image/png" href="assets/media/branding/favicon.png" />
+
+  <!-- Typography: Playfair Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500;1,600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css" />
+
+  <!-- Pinned GSAP 3.12.5 & ScrollTrigger 3.12.5 -->
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script defer src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Generated Media Manifest (Single source of truth for assets/media/) -->
+  <script defer src="js/media-manifest.js"></script>
+  <!-- Site Configuration (Edit business details, offers & optional CDN overrides here) -->
+  <script defer src="js/config.js"></script>
+  <!-- Application Logic -->
+  <script defer src="js/main.js"></script>
+</head>
+<body>
+
+  <!-- Skip link for keyboard accessibility -->
+  <a href="#main-content" class="skip-link">Skip to main content</a>
+
+  <!-- ===================================================================
+       ULTRA-MINIMAL 1.3s BRAND INTRO
+       =================================================================== -->
+  <div id="brand-intro" role="dialog" aria-modal="true" aria-label="Golden Time Celebrations">
+    <div class="intro-inner">
+      <div class="intro-mask">
+        <div class="intro-wordmark">Golden Time Celebrations</div>
+      </div>
+      <div class="intro-track"><div class="intro-fill"></div></div>
+    </div>
+    <button type="button" class="intro-skip" data-action="dismiss-intro">Skip</button>
+  </div>
+
+  <!-- ===================================================================
+       COMPACT ANNOUNCEMENT BAR + STICKY IVORY HEADER
+       =================================================================== -->
+  <div class="top-chrome" id="top-chrome">
+    <div class="announcement-bar" role="region" aria-label="Special Wedding Offers">
+      <div class="announcement-inner">
+        <span>Exclusive Wedding &amp; Muhurtham Packages</span>
+        <button type="button" class="announcement-cta" data-action="go-offers">Explore Offers &rarr;</button>
+      </div>
+    </div>
+
+    <header id="site-header" class="site-header">
+      <div class="container header-inner">
+        <button type="button" class="brand-mark" data-route="home" aria-label="Golden Time Celebrations Home">
+          <span class="brand-monogram" id="brand-monogram">GTC</span>
+          <span>
+            <span class="brand-name">Golden Time Celebrations</span>
+            <span class="brand-loc">Mysuru</span>
+          </span>
+        </button>
+
+        <nav class="desktop-nav" aria-label="Primary Navigation">
+          <button type="button" class="nav-link is-active" data-nav="home" data-route="home">Home</button>
+          <button type="button" class="nav-link nav-link-offers" data-nav="offers" data-route="offers">
+            <span class="nav-dot" aria-hidden="true"></span>
+            Special Offers
+          </button>
+          <button type="button" class="nav-link" data-nav="hall" data-route="hall">Celebration Hall</button>
+          <button type="button" class="nav-link" data-nav="dining" data-route="dining">Dining</button>
+          <button type="button" class="nav-link" data-nav="facilities" data-route="facilities">Facilities</button>
+          <button type="button" class="nav-link" data-nav="gallery" data-route="gallery">Gallery</button>
+          <button type="button" class="nav-link" data-nav="reviews" data-route="reviews">Reviews</button>
+          <button type="button" class="nav-link" data-nav="contact" data-route="contact">Contact</button>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="btn btn-espresso header-cta" data-enquiry="">Check Your Date</button>
+          <button type="button" class="menu-toggle" id="menu-toggle-btn" data-action="open-drawer" aria-label="Open Menu" aria-expanded="false" aria-controls="mobile-drawer">
+            <span aria-hidden="true" class="menu-toggle-icon">&#9776;</span>
+          </button>
+        </div>
+      </div>
+    </header>
+  </div>
+
+  <!-- Full-Height Ivory Mobile Drawer -->
+  <div id="drawer-backdrop" class="drawer-backdrop" data-action="close-drawer"></div>
+  <aside id="mobile-drawer" class="mobile-drawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation" aria-hidden="true">
+    <div>
+      <div class="drawer-header">
+        <span class="font-serif drawer-brand">Golden Time Celebrations</span>
+        <button type="button" class="drawer-close" data-action="close-drawer" aria-label="Close Menu">&times;</button>
+      </div>
+      <nav class="drawer-nav" aria-label="Mobile Links">
+        <button type="button" class="drawer-link drawer-link-offers" data-route="offers" data-close-drawer="true">
+          <span>Special Offers</span>
+          <span class="drawer-badge">01&ndash;03</span>
+        </button>
+        <button type="button" class="drawer-link" data-route="home" data-close-drawer="true">Home</button>
+        <button type="button" class="drawer-link" data-route="hall" data-close-drawer="true">Celebration Hall</button>
+        <button type="button" class="drawer-link" data-route="dining" data-close-drawer="true">Dining &amp; Catering</button>
+        <button type="button" class="drawer-link" data-route="facilities" data-close-drawer="true">Facilities</button>
+        <button type="button" class="drawer-link" data-route="gallery" data-close-drawer="true">Gallery</button>
+        <button type="button" class="drawer-link" data-route="reviews" data-close-drawer="true">Reviews</button>
+        <button type="button" class="drawer-link" data-route="contact" data-close-drawer="true">Contact &amp; Location</button>
+      </nav>
+    </div>
+    <div class="drawer-actions">
+      <button type="button" class="btn btn-espresso btn-full" data-close-drawer="true" data-enquiry="">Check Your Date</button>
+      <button type="button" class="btn btn-wa btn-full" data-close-drawer="true" data-wa="">WhatsApp Enquiry</button>
+    </div>
+  </aside>
+
+  <!-- Sub-view Return Bar -->
+  <div id="subview-bar" class="subview-bar" style="display:none;">
+    <div class="container">
+      <button type="button" class="subview-back" data-route="home">&larr; Back to Home</button>
+    </div>
+  </div>
+
+  <!-- ===================================================================
+       MAIN CONTENT (8 ARCHITECTURAL VIEWS)
+       =================================================================== -->
+  <main id="main-content">
+
+    <!-- =================================================================
+         VIEW 1: HOME
+         ================================================================= -->
+    <section id="view-home" class="page-view is-active" aria-label="Home">
+      <!-- MODERN ASYMMETRIC SPLIT HERO (ZERO COVERED IMAGE) -->
+      <div class="hero-split">
+        <div class="hero-grid">
+          <div class="hero-left">
+            <span class="micro-label hero-anim">Golden Time Celebrations &middot; Mysuru</span>
+            <h1 class="display-title hero-title hero-anim">Where <em>Forever</em> Begins.</h1>
+            <p class="hero-desc hero-anim">
+              Sunlit architectural elegance designed for sacred Muhurthams, grand receptions, and unforgettable family celebrations.
+            </p>
+            <div class="hero-ctas hero-anim">
+              <button type="button" class="btn btn-gold" data-scroll-to="offers-showpiece">Explore Special Offers</button>
+              <button type="button" class="btn btn-outline-dark" data-scroll-to="venue-highlights">Explore the Venue</button>
+            </div>
+            <div class="hero-quick-offers hero-anim">
+              <button type="button" class="hero-quick-item" data-scroll-to="home-offer-01">
+                <span><span class="hero-quick-num">01</span>Royal Lagna &amp; Reception Combo</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="hero-quick-item" data-scroll-to="home-offer-02">
+                <span><span class="hero-quick-num">02</span>Grand Reception Evening Package</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+              <button type="button" class="hero-quick-item" data-scroll-to="home-offer-03">
+                <span><span class="hero-quick-num">03</span>Weekday Muhurtham Special</span>
+                <span aria-hidden="true">&rarr;</span>
+              </button>
+            </div>
+          </div>
+
+          <div class="hero-right" id="hero-slideshow">
+            <div class="hero-photo-stage" aria-label="Venue Photography Slideshow" id="hero-photo-stage">
+              <!-- Slides rendered from VENUE_CONFIG.heroSlides -->
+            </div>
+
+            <!-- Control strip strictly BELOW the photo -->
+            <div class="hero-control-strip">
+              <div class="hero-slide-meta">
+                <span class="hero-counter" id="hero-counter">01 / 03</span>
+                <span class="hero-slide-label" id="hero-slide-label">Grand Celebration Hall</span>
+              </div>
+              <div class="hero-progress-wrap" aria-hidden="true">
+                <div class="hero-progress-bar" id="hero-progress-bar"></div>
+              </div>
+              <div class="hero-arrows">
+                <button type="button" class="hero-arrow-btn" data-hero-step="-1" aria-label="Previous Slide">&larr;</button>
+                <button type="button" class="hero-arrow-btn" data-hero-step="1" aria-label="Next Slide">&rarr;</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SPECIAL OFFERS SHOWPIECE (IMMEDIATELY BELOW HERO) -->
+      <div id="offers-showpiece" class="section section-champagne">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Exclusive Packages</span>
+              <h2 class="section-title section-heading-gap">Beautiful Celebrations. Exceptional Offers.</h2>
+            </div>
+            <button type="button" class="btn-text" data-route="offers">View Full Comparison &rarr;</button>
+          </div>
+
+          <div id="home-offers-mount"></div>
+        </div>
+      </div>
+
+      <!-- EXPLORE EVERY SPACE — BENTO GRID (ZERO COVERED IMAGES) -->
+      <div id="venue-highlights" class="section section-ivory">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Explore Every Space</span>
+              <h2 class="section-title section-heading-gap">Architectural Hospitality</h2>
+            </div>
+            <p class="lead-text lead-narrow">Clean, uncluttered views into each space built for comfort and effortless celebrations.</p>
+          </div>
+
+          <div class="quick-pills reveal">
+            <button type="button" class="pill-btn" data-route="hall">Celebration Hall</button>
+            <button type="button" class="pill-btn" data-route="dining">Dining &amp; Catering</button>
+            <button type="button" class="pill-btn" data-route="facilities">Rooms &amp; Facilities</button>
+            <button type="button" class="pill-btn" data-route="gallery">Gallery</button>
+            <button type="button" class="pill-btn" data-route="reviews">Reviews</button>
+            <button type="button" class="pill-btn" data-route="contact">Contact</button>
+          </div>
+
+          <div class="bento-grid">
+            <article class="space-card span-7 reveal" data-route="hall" role="button" tabindex="0">
+              <div class="space-media">
+                <img src="assets/media/fallback/hall-day.svg" data-media-slot="bento.hall" alt="Celebration Hall interior" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">01 &middot; Main Venue</span>
+                <h3 class="space-title">Celebration Hall</h3>
+                <p class="space-desc">Grand air-conditioned hall with elevated mandapa stage and interactive Day vs. Night lighting comparison.</p>
+                <span class="btn-text">Explore Hall &rarr;</span>
+              </div>
+            </article>
+
+            <article class="space-card span-5 reveal" data-route="dining" role="button" tabindex="0">
+              <div class="space-media">
+                <img src="assets/media/fallback/dining.svg" data-media-slot="bento.dining" alt="Dining hall and buffet service" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">02 &middot; Culinary Hospitality</span>
+                <h3 class="space-title">Dining &amp; Catering</h3>
+                <p class="space-desc">Traditional banana-leaf dining and grand reception buffets with our printable sample menu.</p>
+                <span class="btn-text">Explore Dining &rarr;</span>
+              </div>
+            </article>
+
+            <article class="space-card span-4 reveal" data-route="facilities" role="button" tabindex="0">
+              <div class="space-media">
+                <img src="assets/media/fallback/facilities.svg" data-media-slot="bento.facilities" alt="Bridal and guest rooms" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">03 &middot; Guest Comfort</span>
+                <h3 class="space-title">Rooms &amp; Facilities</h3>
+                <p class="space-desc">Bridal &amp; groom suites, guest rooms, parking, elderly access, and power backup.</p>
+                <span class="btn-text">Explore Facilities &rarr;</span>
+              </div>
+            </article>
+
+            <article class="space-card span-4 reveal" data-route="gallery" role="button" tabindex="0">
+              <div class="space-media">
+                <img src="assets/media/fallback/gallery.svg" data-media-slot="bento.gallery" alt="Wedding and reception gallery" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">04 &middot; Visual Archive</span>
+                <h3 class="space-title">Photo &amp; Video Gallery</h3>
+                <p class="space-desc">Browse weddings, receptions, mandapa stages, dining, and architecture.</p>
+                <span class="btn-text">Open Gallery &rarr;</span>
+              </div>
+            </article>
+
+            <article class="space-card span-4 reveal" data-route="contact" role="button" tabindex="0">
+              <div class="space-media">
+                <img src="assets/media/fallback/hall-night.svg" data-media-slot="bento.contact" alt="Venue visit and contact" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">05 &middot; Plan Your Visit</span>
+                <h3 class="space-title">Location &amp; Contact</h3>
+                <p class="space-desc">Schedule a guided walkthrough in Mysuru or enquire with our booking desk.</p>
+                <span class="btn-text">Visit &amp; Contact &rarr;</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+
+      <!-- COMPLETE VIRTUAL VENUE TOUR PREVIEW -->
+      <div class="section section-champagne">
+        <div class="container">
+          <div class="studio-grid">
+            <div class="reveal">
+              <span class="micro-label">Complete Virtual Tour</span>
+              <h2 class="section-title section-heading-gap">Experience the Venue Before Your Visit</h2>
+              <p class="lead-text mt-sm">Select a chapter to preview each space. When our full walkthrough film is added, chapters jump directly to that timestamp.</p>
+
+              <div class="chapter-list" id="tour-chapters">
+                <!-- Chapters rendered from VENUE_CONFIG.tourChapters -->
+              </div>
+
+              <div class="action-row">
+                <button type="button" class="btn btn-espresso" data-enquiry="Venue Visit &amp; Walkthrough">Schedule Your Venue Visit</button>
+                <button type="button" class="btn btn-outline-dark" data-route="offers">Special Offers</button>
+              </div>
+            </div>
+
+            <div class="reveal">
+              <div class="media-stage-box" id="tour-video-mount"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- MODERN FAQ SPLIT ACCORDION -->
+      <div class="section section-ivory">
+        <div class="container">
+          <div class="faq-split">
+            <div class="faq-sticky reveal">
+              <span class="micro-label">Helpful Guidance</span>
+              <h2 class="section-title section-heading-gap mb-sm">Frequently Asked Questions</h2>
+              <p class="lead-text mb-md">Clear answers about package enquiries, venue visits, and dining arrangements.</p>
+              <button type="button" class="btn-text" data-wa="">Ask on WhatsApp &rarr;</button>
+            </div>
+            <div class="faq-list reveal" id="home-faq-mount"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 2: DEDICATED SPECIAL OFFERS PAGE
+         ================================================================= -->
+    <section id="view-offers" class="page-view" aria-label="Special Offers">
+      <div class="section section-champagne section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Signature Wedding Packages</span>
+              <h1 class="section-title section-heading-gap">Special Wedding &amp; Muhurtham Offers</h1>
+            </div>
+            <p class="lead-text lead-narrow">Explore all three packages below and request official pricing for your preferred wedding date.</p>
+          </div>
+
+          <div id="page-offers-mount"></div>
+
+          <!-- Package Walkthrough (EN / ಕನ್ನಡ) -->
+          <div class="walkthrough-block reveal">
+            <div class="studio-grid" id="presenter-studio-grid">
+              <div class="media-stage-box" id="presenter-video-mount"></div>
+              <div>
+                <span class="micro-label">Package Walkthrough</span>
+                <h2 class="section-title sub-section-heading">Discover What&rsquo;s Included</h2>
+                <p class="lead-text mt-xs">Read our clear package overview in English or Kannada. All details are accessible immediately without watching a video.</p>
+                <div class="lang-tabs" role="tablist" aria-label="Language Selection">
+                  <button type="button" class="lang-tab is-active" id="lang-en-btn" role="tab" aria-selected="true" data-lang="en">English</button>
+                  <button type="button" class="lang-tab" id="lang-kn-btn" role="tab" aria-selected="false" data-lang="kn">&#3221;&#3240;&#3277;&#3240;&#3233;</button>
+                </div>
+                <div class="transcript-box" id="presenter-transcript-box"></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Package Comparison Matrix -->
+          <div class="comparison-block reveal">
+            <span class="micro-label">At a Glance</span>
+            <h2 class="section-title sub-section-heading">Package Comparison</h2>
+            <div class="comparison-wrap">
+              <table class="comparison-table">
+                <thead>
+                  <tr>
+                    <th scope="col">Inclusion</th>
+                    <th scope="col">01 &middot; Royal Lagna &amp; Reception</th>
+                    <th scope="col">02 &middot; Grand Reception Evening</th>
+                    <th scope="col">03 &middot; Weekday Muhurtham</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Ideal Occasion</th>
+                    <td>Full Wedding &amp; Reception</td>
+                    <td>Evening Reception</td>
+                    <td>Weekday Muhurtham / Lagna</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Celebration Hall</th>
+                    <td>Included (confirm slot timings)</td>
+                    <td>Evening slot</td>
+                    <td>Weekday slot</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Dining Arrangements</th>
+                    <td>Banana-leaf &amp; Buffet support</td>
+                    <td>Grand Buffet support</td>
+                    <td>Traditional Dining support</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Guest &amp; Bridal Rooms</th>
+                    <td>Confirmed on enquiry</td>
+                    <td>Confirmed on enquiry</td>
+                    <td>Confirmed on enquiry</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">Package Pricing</th>
+                    <td><strong>Pricing on Request</strong></td>
+                    <td><strong>Pricing on Request</strong></td>
+                    <td><strong>Pricing on Request</strong></td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+
+          <div class="offers-cta-band reveal">
+            <div>
+              <h3 class="font-serif cta-band-title">Ready to Check Your Wedding Date?</h3>
+              <p class="lead-text mt-2xs">Share your preferred date and guest count for official package details.</p>
+            </div>
+            <div class="action-row">
+              <button type="button" class="btn btn-gold" data-enquiry="">Check Your Date</button>
+              <button type="button" class="btn btn-wa" data-wa="Hello Golden Time Celebrations, I would like to enquire about your Special Wedding &amp; Muhurtham Packages.">WhatsApp Desk</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 3: CELEBRATION HALL
+         ================================================================= -->
+    <section id="view-hall" class="page-view" aria-label="Celebration Hall">
+      <div class="section section-ivory section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Main Venue</span>
+              <h1 class="section-title section-heading-gap">The Celebration Hall</h1>
+            </div>
+            <p class="lead-text lead-narrow">Spacious sightlines, an elevated mandapa stage, and adaptable lighting transitioning smoothly from morning rituals to evening receptions.</p>
+          </div>
+
+          <div class="compare-block reveal">
+            <div class="compare-header">
+              <div>
+                <span class="micro-label">Ambiance Preview</span>
+                <h2 class="font-serif compare-title">Day View vs. Night View</h2>
+              </div>
+              <div class="pill-group" id="compare-mode-pills">
+                <button type="button" class="pill-btn" data-compare="85">Day</button>
+                <button type="button" class="pill-btn is-active" data-compare="50">Split</button>
+                <button type="button" class="pill-btn" data-compare="15">Night</button>
+              </div>
+            </div>
+
+            <div class="compare-stage" id="compare-stage" role="slider" aria-label="Day View and Night View Comparison" aria-valuemin="5" aria-valuemax="95" aria-valuenow="50" aria-valuetext="50% Day View, 50% Night View" tabindex="0">
+              <img class="compare-night" data-media-slot="hall.after" src="assets/media/fallback/hall-night.svg" alt="Evening reception lighting" />
+              <span class="compare-edge-label compare-edge-night">Night View</span>
+              <div class="compare-overlay" id="compare-overlay">
+                <img class="compare-day" id="compare-day-img" data-media-slot="hall.before" src="assets/media/fallback/hall-day.svg" alt="Daytime natural light hall" />
+                <span class="compare-edge-label compare-edge-day">Day View</span>
+              </div>
+              <div class="compare-handle" id="compare-handle" aria-hidden="true">&#8596;</div>
+            </div>
+            <p class="helper-note">Drag, tap, or use Left and Right arrow keys to compare lighting.</p>
+          </div>
+
+          <div class="two-col-editorial mb-lg">
+            <article class="space-card space-card-static reveal">
+              <div class="space-media">
+                <img src="assets/media/fallback/offer.svg" data-media-slot="hall.lagna" alt="Traditional Lagna mandapa setup" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">Morning Ceremony</span>
+                <h3 class="space-title">Traditional Lagna &amp; Mandapa</h3>
+                <p class="space-desc mb-0">Generous stage proportions for sacred homa rituals, floral mandapa decor, and comfortable family seating.</p>
+              </div>
+            </article>
+            <article class="space-card space-card-static reveal">
+              <div class="space-media">
+                <img src="assets/media/fallback/hall-night.svg" data-media-slot="hall.reception" alt="Grand evening reception stage" loading="lazy" />
+              </div>
+              <div class="space-body">
+                <span class="micro-label">Evening Celebration</span>
+                <h3 class="space-title">Grand Reception Stage</h3>
+                <p class="space-desc mb-0">Warm ambient chandeliers, refined backdrop framing, and seamless guest flow for photography and greetings.</p>
+              </div>
+            </article>
+          </div>
+
+          <div class="action-row">
+            <button type="button" class="btn btn-gold" data-route="offers">Explore Special Offers</button>
+            <button type="button" class="btn btn-espresso" data-enquiry="Royal Lagna &amp; Reception Combo">Enquire About the Hall</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 4: DINING & CATERING
+         ================================================================= -->
+    <section id="view-dining" class="page-view" aria-label="Dining and Catering">
+      <div class="section section-ivory section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Culinary Hospitality</span>
+              <h1 class="section-title section-heading-gap">Dining Hall &amp; Catering</h1>
+            </div>
+            <button type="button" class="btn btn-gold" data-open-modal="menu-modal">View Printable Sample Menu</button>
+          </div>
+
+          <div class="two-col-editorial align-center">
+            <div class="facility-media reveal" id="dining-media-stage">
+              <img src="assets/media/fallback/dining.svg" data-media-slot="dining.primary" alt="Dining hall and buffet service" loading="lazy" />
+            </div>
+            <div class="reveal">
+              <h2 class="font-serif dining-subtitle">Traditional Feasts &amp; Grand Buffets</h2>
+              <p class="lead-text mb-sm">Preview sample culinary categories below. Final menus are customized directly with your chosen caterer.</p>
+              <div class="pill-group mb-sm" id="menu-tabs" role="tablist" aria-label="Menu Categories">
+                <button type="button" class="pill-btn is-active" role="tab" aria-selected="true" data-menu-cat="south">South Indian Oota</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-menu-cat="north">North Indian</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-menu-cat="live">Live Counters</button>
+                <button type="button" class="pill-btn" role="tab" aria-selected="false" data-menu-cat="sweets">Sweets</button>
+              </div>
+              <div id="menu-preview-list" class="menu-preview-list"></div>
+              <button type="button" class="btn btn-espresso" data-enquiry="Dining &amp; Catering Enquiry">Enquire About Dining</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 5: FACILITIES
+         ================================================================= -->
+    <section id="view-facilities" class="page-view" aria-label="Facilities">
+      <div class="section section-ivory section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Thoughtful Comfort</span>
+              <h1 class="section-title section-heading-gap">Rooms, Parking &amp; Facilities</h1>
+            </div>
+            <p class="lead-text lead-narrow">Every detail planned for the comfort of wedding families, elders, and out-of-town guests.</p>
+          </div>
+
+          <div class="facility-row reveal">
+            <div class="facility-media"><img src="assets/media/fallback/facilities.svg" data-media-slot="facilities.bridalSuite" alt="Bridal and groom suites" loading="lazy" /></div>
+            <div class="facility-body">
+              <span class="micro-label">01 &middot; Private Suites</span>
+              <h2 class="font-serif facility-title">Bridal &amp; Groom Suites</h2>
+              <p class="lead-text">Peaceful, well-lit dressing and resting suites located close to the celebration stage for effortless ceremony transitions.</p>
+            </div>
+          </div>
+
+          <div class="facility-row is-reverse reveal">
+            <div class="facility-media"><img src="assets/media/fallback/facilities.svg" data-media-slot="facilities.guestRooms" alt="Guest rooms" loading="lazy" /></div>
+            <div class="facility-body">
+              <span class="micro-label">02 &middot; Family Stay</span>
+              <h2 class="font-serif facility-title">Guest Rooms</h2>
+              <p class="lead-text">Comfortable rooms for close family and visiting guests. Exact room availability and inclusions are confirmed with your package.</p>
+            </div>
+          </div>
+
+          <div class="facility-row reveal">
+            <div class="facility-media"><img src="assets/media/fallback/default.svg" data-media-slot="facilities.parking" alt="Dedicated venue parking" loading="lazy" /></div>
+            <div class="facility-body">
+              <span class="micro-label">03 &middot; Arrival</span>
+              <h2 class="font-serif facility-title">Dedicated Parking</h2>
+              <p class="lead-text">Organized arrival and parking space for guest cars and family buses so every arrival feels unhurried.</p>
+            </div>
+          </div>
+
+          <div class="facility-row is-reverse reveal">
+            <div class="facility-media"><img src="assets/media/fallback/hall-day.svg" data-media-slot="facilities.accessibility" alt="Accessibility and elderly care" loading="lazy" /></div>
+            <div class="facility-body">
+              <span class="micro-label">04 &middot; Inclusive Hospitality</span>
+              <h2 class="font-serif facility-title">Accessibility &amp; Elderly Care</h2>
+              <p class="lead-text">Thoughtful movement access for senior family members and guests requiring assistance. Confirm specific lift/ramp details during your visit.</p>
+            </div>
+          </div>
+
+          <div class="facility-row facility-row-last reveal">
+            <div class="facility-media"><img src="assets/media/fallback/hall-night.svg" data-media-slot="facilities.powerBackup" alt="Air conditioning and power backup" loading="lazy" /></div>
+            <div class="facility-body">
+              <span class="micro-label">05 &middot; Seamless Events</span>
+              <h2 class="font-serif facility-title">Air Conditioning &amp; Power Backup</h2>
+              <p class="lead-text mb-md">Climate-controlled comfort and reliable power continuity so every ritual and celebration proceeds without interruption.</p>
+              <button type="button" class="btn btn-espresso" data-enquiry="Venue Facilities &amp; Visit">Enquire About Facilities</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 6: PHOTO & VIDEO GALLERY (100% UNCOVERED)
+         ================================================================= -->
+    <section id="view-gallery" class="page-view" aria-label="Photo and Video Gallery">
+      <div class="section section-ivory section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Visual Archive</span>
+              <h1 class="section-title section-heading-gap">Photo &amp; Video Gallery</h1>
+            </div>
+            <p class="lead-text lead-narrow">Illustrative architectural and celebration imagery shown as a preview while official Golden Time Celebrations venue photographs are being added.</p>
+          </div>
+
+          <div class="filter-bar" id="gallery-filters" role="tablist" aria-label="Gallery Categories">
+            <button type="button" class="filter-btn is-active" role="tab" aria-selected="true" data-gallery-filter="all">All</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="weddings">Weddings</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="receptions">Receptions</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="mandapa">Mandapa &amp; Stage</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="hall">Celebration Hall</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="dining">Dining</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="rooms">Rooms</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="exterior">Exterior</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="videos">Videos</button>
+            <button type="button" class="filter-btn" role="tab" aria-selected="false" data-gallery-filter="other" id="gallery-filter-other" hidden>Other</button>
+          </div>
+
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 7: REVIEWS (ZERO INVENTED REVIEWS)
+         ================================================================= -->
+    <section id="view-reviews" class="page-view" aria-label="Reviews">
+      <div class="section section-ivory section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Family Stories</span>
+              <h1 class="section-title section-heading-gap">Guest Experiences &amp; Reviews</h1>
+            </div>
+            <p class="lead-text lead-narrow">We publish only genuine, family-approved wedding stories and verified public Google Reviews.</p>
+          </div>
+          <div id="reviews-mount" class="reveal"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =================================================================
+         VIEW 8: CONTACT & LOCATION
+         ================================================================= -->
+    <section id="view-contact" class="page-view" aria-label="Contact and Location">
+      <div class="section section-ivory section-subpage-top">
+        <div class="container">
+          <div class="section-header-row reveal">
+            <div>
+              <span class="micro-label">Concierge &amp; Directions</span>
+              <h1 class="section-title section-heading-gap">Location &amp; Contact</h1>
+            </div>
+            <p class="lead-text lead-narrow">Visit Golden Time Celebrations in Mysuru and experience each space with your family.</p>
+          </div>
+
+          <div class="two-col-editorial">
+            <div class="contact-card reveal">
+              <iframe
+                id="contact-map-iframe"
+                class="contact-map"
+                title="Golden Time Celebrations Location Map"
+                src="https://www.google.com/maps?q=Mysuru,Karnataka,India&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+              </iframe>
+              <div class="contact-card-body">
+                <h2 class="font-serif contact-venue-name">Golden Time Celebrations</h2>
+                <p id="contact-address" class="contact-meta"></p>
+                <p id="contact-hours" class="contact-hours"></p>
+                <div class="action-row">
+                  <button type="button" class="btn btn-espresso" data-action="call">Call Booking Desk</button>
+                  <a id="contact-directions-link" href="https://www.google.com/maps/dir/?api=1&destination=Mysuru,Karnataka" target="_blank" rel="noopener noreferrer" class="btn btn-outline-dark">Get Directions &nearr;</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-visit-card reveal">
+              <span class="micro-label">Direct Enquiry</span>
+              <h2 class="font-serif visit-title">Schedule a Venue Visit</h2>
+              <p class="lead-text mb-md">Share your preferred wedding date, estimated guest count, and package of interest. Our team will respond with official availability and pricing.</p>
+              <div class="action-row">
+                <button type="button" class="btn btn-gold" data-enquiry="">Check Your Date</button>
+                <button type="button" class="btn btn-wa" data-wa="Hello Golden Time Celebrations, I would like to schedule a venue visit in Mysuru.">WhatsApp Desk</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ===================================================================
+       SIGNATURE MODERN FOOTER (#2E241E)
+       =================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div>
+          <h2 class="footer-headline">Every Beautiful Story Deserves a Beautiful Beginning.</h2>
+          <div class="action-row">
+            <button type="button" class="btn btn-gold" data-route="offers">Special Offers</button>
+            <button type="button" class="btn btn-outline-light" data-enquiry="Venue Visit &amp; Walkthrough">Schedule a Visit</button>
+          </div>
+        </div>
+        <div>
+          <h3 class="footer-heading">Celebrations</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-route="home">Home</button></li>
+            <li><button type="button" data-route="offers">Special Offers</button></li>
+            <li><button type="button" data-route="hall">Celebration Hall</button></li>
+            <li><button type="button" data-route="dining">Dining &amp; Catering</button></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Venue</h3>
+          <ul class="footer-links">
+            <li><button type="button" data-route="facilities">Facilities</button></li>
+            <li><button type="button" data-route="gallery">Gallery</button></li>
+            <li><button type="button" data-route="reviews">Reviews</button></li>
+            <li><button type="button" data-route="contact">Contact &amp; Location</button></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Concierge</h3>
+          <ul class="footer-links">
+            <li id="footer-address">Mysuru, Karnataka</li>
+            <li><button type="button" data-action="call" id="footer-phone">Call Booking Desk</button></li>
+            <li><button type="button" data-action="replay-intro">&#8635; Replay Intro</button></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-wordmark reveal" aria-hidden="true">Golden Time Celebrations</div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Golden Time Celebrations, Mysuru. All rights reserved.</p>
+        <p>Luxury Wedding &amp; Convention Hall</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sticky Mobile Bottom Bar & Desktop Floating WhatsApp -->
+  <nav id="mobile-sticky-bar" class="mobile-sticky-bar" aria-label="Quick Actions">
+    <button type="button" class="mobile-bar-btn" data-route="home"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l9-8 9 8v10h-6v-6H9v6H3z"/></svg><span>Home</span></button>
+    <button type="button" class="mobile-bar-btn" data-route="offers"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12v9H4v-9M2 7h20v5H2zM12 21V7M12 7S10.5 3 8 3a2 2 0 000 4zm0 0s1.5-4 4-4a2 2 0 010 4z"/></svg><span>Offers</span></button>
+    <button type="button" class="mobile-bar-btn" data-route="gallery"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v16H3zM3 16l5-5 5 5 3-3 5 5M15.5 9h.01"/></svg><span>Gallery</span></button>
+    <button type="button" class="mobile-bar-btn" data-action="call"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 006 6L16 13l5 2v4a2 2 0 01-2 2A16 16 0 013 5a2 2 0 012-2z"/></svg><span>Call</span></button>
+    <button type="button" class="mobile-bar-btn mobile-bar-wa" data-wa=""><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.7A9 9 0 1112 21a9 9 0 01-4.3-1.1zM8.500 11.5h.01M12 11.5h.01M15.5 11.5h.01"/></svg><span>WhatsApp</span></button>
+  </nav>
+
+  <button type="button" class="desktop-wa-float" data-wa="" aria-label="WhatsApp Enquiry">WhatsApp Enquiry</button>
+
+  <!-- ===================================================================
+       MODALS: ENQUIRY, CONTACT PREVIEW GUARD, LIGHTBOX, PRINTABLE MENU
+       =================================================================== -->
+  <div id="enquiry-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="enquiry-title" data-backdrop-close="enquiry-modal">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal="enquiry-modal" aria-label="Close Enquiry">&times;</button>
+      <span class="micro-label">Availability Enquiry</span>
+      <h2 id="enquiry-title" class="font-serif modal-title">Let&rsquo;s Plan Your Celebration</h2>
+      <p class="modal-note">
+        This is an availability enquiry. Venue management will personally confirm date availability and official package pricing.
+      </p>
+
+      <form id="enquiry-form" class="form-grid" novalidate>
+        <div class="form-grid form-grid-2">
+          <div>
+            <label class="field-label" for="enq-name">Full Name *</label>
+            <input class="field-input" id="enq-name" type="text" required autocomplete="name" placeholder="Your Name" />
+            <div class="field-error" id="err-name">Please enter your full name.</div>
+          </div>
+          <div>
+            <label class="field-label" for="enq-phone">Indian Mobile Number *</label>
+            <input class="field-input" id="enq-phone" type="tel" required autocomplete="tel" placeholder="+91 98765 43210" />
+            <div class="field-error" id="err-phone">Enter a valid 10-digit Indian mobile number (starting with 6&ndash;9).</div>
+          </div>
+        </div>
+        <div class="form-grid form-grid-2">
+          <div>
+            <label class="field-label" for="enq-type">Event Type *</label>
+            <select class="field-input" id="enq-type" required>
+              <option value="Wedding">Wedding</option>
+              <option value="Reception">Reception</option>
+              <option value="Muhurtham">Muhurtham</option>
+              <option value="Engagement">Engagement</option>
+              <option value="Other Celebration">Other Celebration</option>
+            </select>
+          </div>
+          <div>
+            <label class="field-label" for="enq-date">Preferred Event Date *</label>
+            <input class="field-input" id="enq-date" type="date" required />
+            <div class="field-error" id="err-date">Please select today or a future date.</div>
+          </div>
+        </div>
+        <div class="form-grid form-grid-2">
+          <div>
+            <label class="field-label" for="enq-guests">Estimated Guest Count *</label>
+            <input class="field-input" id="enq-guests" type="number" min="1" required placeholder="e.g. 600" />
+            <div class="field-error" id="err-guests">Please enter an estimated guest count.</div>
+          </div>
+          <div>
+            <label class="field-label" for="enq-package">Interested Package</label>
+            <select class="field-input" id="enq-package">
+              <option value="General Venue Enquiry">General Venue Enquiry</option>
+              <option value="Royal Lagna &amp; Reception Combo">01 &middot; Royal Lagna &amp; Reception Combo</option>
+              <option value="Grand Reception Evening Package">02 &middot; Grand Reception Evening Package</option>
+              <option value="Weekday Muhurtham Special">03 &middot; Weekday Muhurtham Special</option>
+              <option value="Venue Visit &amp; Walkthrough">Venue Visit &amp; Walkthrough</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="field-label" for="enq-notes">Additional Requirements</label>
+          <textarea class="field-input" id="enq-notes" rows="2" placeholder="Optional: dining preferences, rooms, timings..."></textarea>
+        </div>
+        <button type="submit" class="btn btn-wa btn-full mt-2xs">Send Enquiry via WhatsApp</button>
+      </form>
+    </div>
+  </div>
+
+  <div id="contact-preview-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="preview-sheet-title" data-backdrop-close="contact-preview-modal">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal="contact-preview-modal" aria-label="Close Preview">&times;</button>
+      <span class="micro-label">Enquiry Message Ready</span>
+      <h2 id="preview-sheet-title" class="font-serif modal-title-sm">Ready to Share with Our Desk</h2>
+      <p class="preview-desc">
+        Our direct WhatsApp and phone lines are being finalized. Copy your formatted enquiry message below so it is ready to share as soon as you connect.
+      </p>
+      <pre id="preview-message-text" class="preview-box"></pre>
+      <div class="action-row">
+        <button type="button" class="btn btn-gold" data-action="copy-preview">Copy Message</button>
+        <button type="button" class="btn btn-outline-dark" data-close-modal="contact-preview-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="lightbox-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Media Lightbox" data-backdrop-close="lightbox-modal">
+    <div class="modal-dialog modal-dialog-wide">
+      <button type="button" class="modal-close" data-close-modal="lightbox-modal" aria-label="Close Lightbox">&times;</button>
+      <div id="lightbox-swipe-area" class="lightbox-stage">
+        <img id="lightbox-img" alt="" class="lightbox-img" hidden />
+        <video id="lightbox-video" class="lightbox-video" controls playsinline preload="metadata" hidden></video>
+      </div>
+      <div class="lightbox-footer">
+        <div>
+          <span id="lightbox-cat" class="micro-label"></span>
+          <p id="lightbox-title" class="font-serif lightbox-caption-title"></p>
+        </div>
+        <div class="lightbox-controls">
+          <button type="button" class="btn btn-outline-dark btn-compact" data-lightbox-step="-1">&larr; Prev</button>
+          <button type="button" class="btn btn-outline-dark btn-compact" data-lightbox-step="1">Next &rarr;</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="menu-modal" class="modal-backdrop" role="dialog" aria-modal="true" aria-label="Printable Sample Menu" data-backdrop-close="menu-modal">
+    <div class="modal-dialog">
+      <button type="button" class="modal-close" data-close-modal="menu-modal" aria-label="Close Sample Menu">&times;</button>
+      <div id="printable-menu">
+        <div class="print-menu-header">
+          <p class="micro-label">Golden Time Celebrations &middot; Mysuru</p>
+          <h2 class="font-serif print-menu-title">Sample Wedding &amp; Reception Menu</h2>
+          <p class="print-menu-sub">Representative menu options &mdash; customized with your chosen caterer.</p>
+        </div>
+        <div id="printable-menu-body" class="print-menu-body">
+          <!-- Populated from VENUE_CONFIG.printableMenu -->
+        </div>
+      </div>
+      <div class="print-menu-actions">
+        <button type="button" class="btn btn-espresso" data-action="print-menu">Print / Save PDF</button>
+        <button type="button" class="btn btn-outline-dark" data-close-modal="menu-modal">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+<script>
+/* phone tab bar: highlight the current page */
+(function () {
+  var tabs = document.querySelectorAll('#mobile-sticky-bar [data-route]');
+  function mark() {
+    var view = document.querySelector('.page-view.is-active');
+    tabs.forEach(function (t) {
+      if (view && view.id === 'view-' + t.dataset.route) t.setAttribute('aria-current', 'page');
+      else t.removeAttribute('aria-current');
+    });
+  }
+  document.querySelectorAll('.page-view').forEach(function (v) {
+    new MutationObserver(mark).observe(v, { attributes: true, attributeFilter: ['class'] });
+  });
+  mark();
+})();
+</script>
+</body>
+</html>

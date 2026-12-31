@@ -1,0 +1,8 @@
+Recommended: Do NOT commit large MP4 videos directly into GitHub or this folder.
+
+Host videos externally (Cloudflare R2, Bunny Stream, AWS S3 + CloudFront, or CDN) as compressed H.264 MP4 files, plus optional WebVTT (.vtt) subtitle files.
+
+Paste the public HTTPS URLs into VENUE_CONFIG.media inside js/config.js:
+- presenterVideoEn / presenterCaptionsEn
+- presenterVideoKn / presenterCaptionsKn
+- virtualTourVideo / virtualTourCaptions

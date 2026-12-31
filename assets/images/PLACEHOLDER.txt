@@ -1,0 +1,7 @@
+Place optimized real Golden Time Celebrations photographs here (WebP or compressed JPG).
+
+Recommended sizes:
+- Hero / Celebration Hall (Day & Night): 1600px–1920px wide (keep under ~350 KB)
+- Offer cards / Facilities / Dining / Gallery: 1000px–1400px wide (keep under ~250 KB)
+
+After adding files, update the paths in js/config.js and the static <img> tags inside index.html.

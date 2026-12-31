@@ -1,0 +1,5 @@
+# Update the Sitemap URL with your live domain before launch
+User-agent: *
+Allow: /
+
+Sitemap: https://example.com/sitemap.xml
