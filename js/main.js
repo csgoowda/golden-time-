@@ -1757,11 +1757,24 @@
     setText('footer-address', contact.address);
     setText('footer-phone', contact.phoneDisplay);
 
+    if (contact.address) {
+      document.querySelectorAll('[data-contact-address]').forEach(el => { el.textContent = contact.address; });
+    }
+    if (contact.hours) {
+      document.querySelectorAll('[data-contact-hours]').forEach(el => { el.textContent = contact.hours; });
+    }
+
     const dirLink = document.getElementById('contact-directions-link');
     if (dirLink && contact.directionsUrl) dirLink.href = contact.directionsUrl;
+    if (contact.directionsUrl) {
+      document.querySelectorAll('[data-contact-directions]').forEach(el => { el.href = contact.directionsUrl; });
+    }
 
     const mapFrame = document.getElementById('contact-map-iframe');
     if (mapFrame && contact.mapEmbedUrl) mapFrame.src = contact.mapEmbedUrl;
+    if (contact.mapEmbedUrl) {
+      document.querySelectorAll('[data-contact-map]').forEach(el => { el.src = contact.mapEmbedUrl; });
+    }
 
     const dateInput = document.getElementById('enq-date');
     if (dateInput) dateInput.min = getLocalTodayYYYYMMDD();
