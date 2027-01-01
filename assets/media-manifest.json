@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-31T10:55:57.001Z",
+  "generatedAt": "2027-01-01T01:11:51.000Z",
   "cdnBaseUrl": "",
   "stats": {
     "totalFiles": 77,
@@ -15,44 +15,30 @@
       "id": "branding:logo.webp",
       "relPath": "branding/logo.webp",
       "type": "image",
-      "src": "assets/optimized/branding/logo-5b576062/w1024.webp",
-      "img": "assets/optimized/branding/logo-5b576062/w1024.webp",
-      "fallbackSrc": "assets/optimized/branding/logo-5b576062/fallback.jpg",
-      "avifSrc": "assets/optimized/branding/logo-5b576062/w1024.avif",
-      "rasterPreview": "assets/optimized/branding/logo-5b576062/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/branding/logo-5b576062/w640.webp"
-        },
-        {
-          "width": 1024,
-          "src": "assets/optimized/branding/logo-5b576062/w1024.webp"
-        }
-      ],
+      "src": "assets/media/branding/logo.webp",
+      "img": "assets/media/branding/logo.webp",
+      "fallbackSrc": "assets/media/branding/logo.webp",
+      "rasterPreview": "assets/media/branding/logo.webp",
+      "srcset": [],
       "title": "Logo",
       "alt": "Logo",
       "label": "Logo",
       "width": 1024,
       "height": 1024,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "favicon": {
       "id": "branding:favicon.png",
       "relPath": "branding/favicon.png",
       "type": "image",
-      "src": "assets/optimized/branding/favicon-044190d1/w256.webp",
-      "img": "assets/optimized/branding/favicon-044190d1/w256.webp",
-      "fallbackSrc": "assets/optimized/branding/favicon-044190d1/fallback.jpg",
-      "avifSrc": "assets/optimized/branding/favicon-044190d1/w256.avif",
-      "rasterPreview": "assets/optimized/branding/favicon-044190d1/fallback.jpg",
-      "srcset": [
-        {
-          "width": 256,
-          "src": "assets/optimized/branding/favicon-044190d1/w256.webp"
-        }
-      ],
+      "format": "png",
+      "src": "assets/media/branding/favicon.png",
+      "img": "assets/media/branding/favicon.png",
+      "fallbackSrc": "assets/media/branding/favicon.png",
+      "rasterPreview": "assets/media/branding/favicon.png",
+      "srcset": [],
       "title": "Favicon",
       "alt": "Favicon",
       "label": "Favicon",
@@ -63,7 +49,7 @@
     }
   },
   "seo": {
-    "ogImage": "assets/optimized/seo/01-og-showcase-afb4379e/fallback.jpg",
+    "ogImage": "assets/media/seo/01-og-showcase.webp",
     "ogImageAlt": "Og Showcase"
   },
   "heroSlides": [
@@ -71,125 +57,73 @@
       "id": "hero:01-grand-hall.webp",
       "relPath": "hero/01-grand-hall.webp",
       "type": "image",
-      "src": "assets/optimized/hero/01-grand-hall-88900ca0/w1920.webp",
-      "img": "assets/optimized/hero/01-grand-hall-88900ca0/w1920.webp",
-      "fallbackSrc": "assets/optimized/hero/01-grand-hall-88900ca0/fallback.jpg",
-      "avifSrc": "assets/optimized/hero/01-grand-hall-88900ca0/w1280.avif",
-      "rasterPreview": "assets/optimized/hero/01-grand-hall-88900ca0/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hero/01-grand-hall-88900ca0/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hero/01-grand-hall-88900ca0/w1280.webp"
-        },
-        {
-          "width": 1920,
-          "src": "assets/optimized/hero/01-grand-hall-88900ca0/w1920.webp"
-        }
-      ],
+      "src": "assets/media/hero/01-grand-hall.webp",
+      "img": "assets/media/hero/01-grand-hall.webp",
+      "fallbackSrc": "assets/media/hero/01-grand-hall.webp",
+      "rasterPreview": "assets/media/hero/01-grand-hall.webp",
+      "srcset": [],
       "title": "Grand Hall",
       "alt": "Grand Hall",
       "label": "Grand Hall",
       "width": 1920,
       "height": 1080,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     {
       "id": "hero:02-royal-mandapa.webp",
       "relPath": "hero/02-royal-mandapa.webp",
       "type": "image",
-      "src": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1920.webp",
-      "img": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1920.webp",
-      "fallbackSrc": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/fallback.jpg",
-      "avifSrc": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1280.avif",
-      "rasterPreview": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1280.webp"
-        },
-        {
-          "width": 1920,
-          "src": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1920.webp"
-        }
-      ],
+      "src": "assets/media/hero/02-royal-mandapa.webp",
+      "img": "assets/media/hero/02-royal-mandapa.webp",
+      "fallbackSrc": "assets/media/hero/02-royal-mandapa.webp",
+      "rasterPreview": "assets/media/hero/02-royal-mandapa.webp",
+      "srcset": [],
       "title": "Royal Mandapa",
       "alt": "Royal Mandapa",
       "label": "Royal Mandapa",
       "width": 1920,
       "height": 1080,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     {
       "id": "hero:03-evening-reception.webp",
       "relPath": "hero/03-evening-reception.webp",
       "type": "image",
-      "src": "assets/optimized/hero/03-evening-reception-f12180db/w1920.webp",
-      "img": "assets/optimized/hero/03-evening-reception-f12180db/w1920.webp",
-      "fallbackSrc": "assets/optimized/hero/03-evening-reception-f12180db/fallback.jpg",
-      "avifSrc": "assets/optimized/hero/03-evening-reception-f12180db/w1280.avif",
-      "rasterPreview": "assets/optimized/hero/03-evening-reception-f12180db/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hero/03-evening-reception-f12180db/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hero/03-evening-reception-f12180db/w1280.webp"
-        },
-        {
-          "width": 1920,
-          "src": "assets/optimized/hero/03-evening-reception-f12180db/w1920.webp"
-        }
-      ],
+      "src": "assets/media/hero/03-evening-reception.webp",
+      "img": "assets/media/hero/03-evening-reception.webp",
+      "fallbackSrc": "assets/media/hero/03-evening-reception.webp",
+      "rasterPreview": "assets/media/hero/03-evening-reception.webp",
+      "srcset": [],
       "title": "Evening Reception",
       "alt": "Evening Reception",
       "label": "Evening Reception",
       "width": 1920,
       "height": 1080,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     {
       "id": "hero:04-venue-exterior.webp",
       "relPath": "hero/04-venue-exterior.webp",
       "type": "image",
-      "src": "assets/optimized/hero/04-venue-exterior-10e4f575/w1920.webp",
-      "img": "assets/optimized/hero/04-venue-exterior-10e4f575/w1920.webp",
-      "fallbackSrc": "assets/optimized/hero/04-venue-exterior-10e4f575/fallback.jpg",
-      "avifSrc": "assets/optimized/hero/04-venue-exterior-10e4f575/w1280.avif",
-      "rasterPreview": "assets/optimized/hero/04-venue-exterior-10e4f575/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hero/04-venue-exterior-10e4f575/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hero/04-venue-exterior-10e4f575/w1280.webp"
-        },
-        {
-          "width": 1920,
-          "src": "assets/optimized/hero/04-venue-exterior-10e4f575/w1920.webp"
-        }
-      ],
+      "src": "assets/media/hero/04-venue-exterior.webp",
+      "img": "assets/media/hero/04-venue-exterior.webp",
+      "fallbackSrc": "assets/media/hero/04-venue-exterior.webp",
+      "rasterPreview": "assets/media/hero/04-venue-exterior.webp",
+      "srcset": [],
       "title": "Venue Exterior",
       "alt": "Venue Exterior",
       "label": "Venue Exterior",
       "width": 1920,
       "height": 1080,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     }
   ],
   "offers": {
@@ -197,94 +131,55 @@
       "id": "offers/offer-01:01-royal-lagna.webp",
       "relPath": "offers/offer-01/01-royal-lagna.webp",
       "type": "image",
-      "src": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1600.webp",
-      "img": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1600.webp",
-      "fallbackSrc": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/fallback.jpg",
-      "avifSrc": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1280.avif",
-      "rasterPreview": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1600.webp"
-        }
-      ],
+      "src": "assets/media/offers/offer-01/01-royal-lagna.webp",
+      "img": "assets/media/offers/offer-01/01-royal-lagna.webp",
+      "fallbackSrc": "assets/media/offers/offer-01/01-royal-lagna.webp",
+      "rasterPreview": "assets/media/offers/offer-01/01-royal-lagna.webp",
+      "srcset": [],
       "title": "Royal Lagna",
       "alt": "Royal Lagna",
       "label": "Royal Lagna",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "offer-02": {
       "id": "offers/offer-02:01-grand-reception.webp",
       "relPath": "offers/offer-02/01-grand-reception.webp",
       "type": "image",
-      "src": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1600.webp",
-      "img": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1600.webp",
-      "fallbackSrc": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/fallback.jpg",
-      "avifSrc": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1280.avif",
-      "rasterPreview": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1600.webp"
-        }
-      ],
+      "src": "assets/media/offers/offer-02/01-grand-reception.webp",
+      "img": "assets/media/offers/offer-02/01-grand-reception.webp",
+      "fallbackSrc": "assets/media/offers/offer-02/01-grand-reception.webp",
+      "rasterPreview": "assets/media/offers/offer-02/01-grand-reception.webp",
+      "srcset": [],
       "title": "Grand Reception",
       "alt": "Grand Reception",
       "label": "Grand Reception",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "offer-03": {
       "id": "offers/offer-03:01-weekday-muhurtham.webp",
       "relPath": "offers/offer-03/01-weekday-muhurtham.webp",
       "type": "image",
-      "src": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1600.webp",
-      "img": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1600.webp",
-      "fallbackSrc": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/fallback.jpg",
-      "avifSrc": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1280.avif",
-      "rasterPreview": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1600.webp"
-        }
-      ],
+      "src": "assets/media/offers/offer-03/01-weekday-muhurtham.webp",
+      "img": "assets/media/offers/offer-03/01-weekday-muhurtham.webp",
+      "fallbackSrc": "assets/media/offers/offer-03/01-weekday-muhurtham.webp",
+      "rasterPreview": "assets/media/offers/offer-03/01-weekday-muhurtham.webp",
+      "srcset": [],
       "title": "Weekday Muhurtham",
       "alt": "Weekday Muhurtham",
       "label": "Weekday Muhurtham",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     }
   },
   "hall": {
@@ -293,219 +188,128 @@
         "id": "hall/main:01-main-hall.webp",
         "relPath": "hall/main/01-main-hall.webp",
         "type": "image",
-        "src": "assets/optimized/hall/main/01-main-hall-612bdadc/w1600.webp",
-        "img": "assets/optimized/hall/main/01-main-hall-612bdadc/w1600.webp",
-        "fallbackSrc": "assets/optimized/hall/main/01-main-hall-612bdadc/fallback.jpg",
-        "avifSrc": "assets/optimized/hall/main/01-main-hall-612bdadc/w1280.avif",
-        "rasterPreview": "assets/optimized/hall/main/01-main-hall-612bdadc/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/hall/main/01-main-hall-612bdadc/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/hall/main/01-main-hall-612bdadc/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/hall/main/01-main-hall-612bdadc/w1600.webp"
-          }
-        ],
+        "src": "assets/media/hall/main/01-main-hall.webp",
+        "img": "assets/media/hall/main/01-main-hall.webp",
+        "fallbackSrc": "assets/media/hall/main/01-main-hall.webp",
+        "rasterPreview": "assets/media/hall/main/01-main-hall.webp",
+        "srcset": [],
         "title": "Main Hall",
         "alt": "Main Hall",
         "label": "Main Hall",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       {
         "id": "hall/main:02-lagna-setup.webp",
         "relPath": "hall/main/02-lagna-setup.webp",
         "type": "image",
-        "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp",
-        "img": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp",
-        "fallbackSrc": "assets/optimized/hall/main/02-lagna-setup-48557127/fallback.jpg",
-        "avifSrc": "assets/optimized/hall/main/02-lagna-setup-48557127/w1280.avif",
-        "rasterPreview": "assets/optimized/hall/main/02-lagna-setup-48557127/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp"
-          }
-        ],
+        "src": "assets/media/hall/main/02-lagna-setup.webp",
+        "img": "assets/media/hall/main/02-lagna-setup.webp",
+        "fallbackSrc": "assets/media/hall/main/02-lagna-setup.webp",
+        "rasterPreview": "assets/media/hall/main/02-lagna-setup.webp",
+        "srcset": [],
         "title": "Lagna Setup",
         "alt": "Lagna Setup",
         "label": "Lagna Setup",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       {
         "id": "hall/main:03-reception-setup.webp",
         "relPath": "hall/main/03-reception-setup.webp",
         "type": "image",
-        "src": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp",
-        "img": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp",
-        "fallbackSrc": "assets/optimized/hall/main/03-reception-setup-94821890/fallback.jpg",
-        "avifSrc": "assets/optimized/hall/main/03-reception-setup-94821890/w1280.avif",
-        "rasterPreview": "assets/optimized/hall/main/03-reception-setup-94821890/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/hall/main/03-reception-setup-94821890/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/hall/main/03-reception-setup-94821890/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp"
-          }
-        ],
+        "src": "assets/media/hall/main/03-reception-setup.webp",
+        "img": "assets/media/hall/main/03-reception-setup.webp",
+        "fallbackSrc": "assets/media/hall/main/03-reception-setup.webp",
+        "rasterPreview": "assets/media/hall/main/03-reception-setup.webp",
+        "srcset": [],
         "title": "Reception Setup",
         "alt": "Reception Setup",
         "label": "Reception Setup",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       }
     ],
     "before": {
       "id": "hall/before:01-day-hall.webp",
       "relPath": "hall/before/01-day-hall.webp",
       "type": "image",
-      "src": "assets/optimized/hall/before/01-day-hall-7aee75c1/w1600.webp",
-      "img": "assets/optimized/hall/before/01-day-hall-7aee75c1/w1600.webp",
-      "fallbackSrc": "assets/optimized/hall/before/01-day-hall-7aee75c1/fallback.jpg",
-      "avifSrc": "assets/optimized/hall/before/01-day-hall-7aee75c1/w1280.avif",
-      "rasterPreview": "assets/optimized/hall/before/01-day-hall-7aee75c1/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hall/before/01-day-hall-7aee75c1/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hall/before/01-day-hall-7aee75c1/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/hall/before/01-day-hall-7aee75c1/w1600.webp"
-        }
-      ],
+      "src": "assets/media/hall/before/01-day-hall.webp",
+      "img": "assets/media/hall/before/01-day-hall.webp",
+      "fallbackSrc": "assets/media/hall/before/01-day-hall.webp",
+      "rasterPreview": "assets/media/hall/before/01-day-hall.webp",
+      "srcset": [],
       "title": "Day Hall",
       "alt": "Day Hall",
       "label": "Day Hall",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "after": {
       "id": "hall/after:01-night-hall.webp",
       "relPath": "hall/after/01-night-hall.webp",
       "type": "image",
-      "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp",
-      "img": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp",
-      "fallbackSrc": "assets/optimized/hall/after/01-night-hall-d8bb65b8/fallback.jpg",
-      "avifSrc": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1280.avif",
-      "rasterPreview": "assets/optimized/hall/after/01-night-hall-d8bb65b8/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp"
-        }
-      ],
+      "src": "assets/media/hall/after/01-night-hall.webp",
+      "img": "assets/media/hall/after/01-night-hall.webp",
+      "fallbackSrc": "assets/media/hall/after/01-night-hall.webp",
+      "rasterPreview": "assets/media/hall/after/01-night-hall.webp",
+      "srcset": [],
       "title": "Night Hall",
       "alt": "Night Hall",
       "label": "Night Hall",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "lagna": {
       "id": "hall/main:02-lagna-setup.webp",
       "relPath": "hall/main/02-lagna-setup.webp",
       "type": "image",
-      "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp",
-      "img": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp",
-      "fallbackSrc": "assets/optimized/hall/main/02-lagna-setup-48557127/fallback.jpg",
-      "avifSrc": "assets/optimized/hall/main/02-lagna-setup-48557127/w1280.avif",
-      "rasterPreview": "assets/optimized/hall/main/02-lagna-setup-48557127/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp"
-        }
-      ],
+      "src": "assets/media/hall/main/02-lagna-setup.webp",
+      "img": "assets/media/hall/main/02-lagna-setup.webp",
+      "fallbackSrc": "assets/media/hall/main/02-lagna-setup.webp",
+      "rasterPreview": "assets/media/hall/main/02-lagna-setup.webp",
+      "srcset": [],
       "title": "Lagna Setup",
       "alt": "Lagna Setup",
       "label": "Lagna Setup",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "reception": {
       "id": "hall/main:03-reception-setup.webp",
       "relPath": "hall/main/03-reception-setup.webp",
       "type": "image",
-      "src": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp",
-      "img": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp",
-      "fallbackSrc": "assets/optimized/hall/main/03-reception-setup-94821890/fallback.jpg",
-      "avifSrc": "assets/optimized/hall/main/03-reception-setup-94821890/w1280.avif",
-      "rasterPreview": "assets/optimized/hall/main/03-reception-setup-94821890/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/hall/main/03-reception-setup-94821890/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/hall/main/03-reception-setup-94821890/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp"
-        }
-      ],
+      "src": "assets/media/hall/main/03-reception-setup.webp",
+      "img": "assets/media/hall/main/03-reception-setup.webp",
+      "fallbackSrc": "assets/media/hall/main/03-reception-setup.webp",
+      "rasterPreview": "assets/media/hall/main/03-reception-setup.webp",
+      "srcset": [],
       "title": "Reception Setup",
       "alt": "Reception Setup",
       "label": "Reception Setup",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     }
   },
   "dining": [
@@ -513,94 +317,55 @@
       "id": "dining:01-grand-dining-hall.webp",
       "relPath": "dining/01-grand-dining-hall.webp",
       "type": "image",
-      "src": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1600.webp",
-      "img": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1600.webp",
-      "fallbackSrc": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/fallback.jpg",
-      "avifSrc": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1280.avif",
-      "rasterPreview": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1600.webp"
-        }
-      ],
+      "src": "assets/media/dining/01-grand-dining-hall.webp",
+      "img": "assets/media/dining/01-grand-dining-hall.webp",
+      "fallbackSrc": "assets/media/dining/01-grand-dining-hall.webp",
+      "rasterPreview": "assets/media/dining/01-grand-dining-hall.webp",
+      "srcset": [],
       "title": "Grand Dining Hall",
       "alt": "Grand Dining Hall",
       "label": "Grand Dining Hall",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     {
       "id": "dining:02-traditional-banana-leaf-meal.webp",
       "relPath": "dining/02-traditional-banana-leaf-meal.webp",
       "type": "image",
-      "src": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1600.webp",
-      "img": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1600.webp",
-      "fallbackSrc": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/fallback.jpg",
-      "avifSrc": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1280.avif",
-      "rasterPreview": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1600.webp"
-        }
-      ],
+      "src": "assets/media/dining/02-traditional-banana-leaf-meal.webp",
+      "img": "assets/media/dining/02-traditional-banana-leaf-meal.webp",
+      "fallbackSrc": "assets/media/dining/02-traditional-banana-leaf-meal.webp",
+      "rasterPreview": "assets/media/dining/02-traditional-banana-leaf-meal.webp",
+      "srcset": [],
       "title": "Traditional Banana Leaf Meal",
       "alt": "Traditional Banana Leaf Meal",
       "label": "Traditional Banana Leaf Meal",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     {
       "id": "dining:03-premium-buffet.webp",
       "relPath": "dining/03-premium-buffet.webp",
       "type": "image",
-      "src": "assets/optimized/dining/03-premium-buffet-e79bc760/w1600.webp",
-      "img": "assets/optimized/dining/03-premium-buffet-e79bc760/w1600.webp",
-      "fallbackSrc": "assets/optimized/dining/03-premium-buffet-e79bc760/fallback.jpg",
-      "avifSrc": "assets/optimized/dining/03-premium-buffet-e79bc760/w1280.avif",
-      "rasterPreview": "assets/optimized/dining/03-premium-buffet-e79bc760/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/dining/03-premium-buffet-e79bc760/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/dining/03-premium-buffet-e79bc760/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/dining/03-premium-buffet-e79bc760/w1600.webp"
-        }
-      ],
+      "src": "assets/media/dining/03-premium-buffet.webp",
+      "img": "assets/media/dining/03-premium-buffet.webp",
+      "fallbackSrc": "assets/media/dining/03-premium-buffet.webp",
+      "rasterPreview": "assets/media/dining/03-premium-buffet.webp",
+      "srcset": [],
       "title": "Premium Buffet",
       "alt": "Premium Buffet",
       "label": "Premium Buffet",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     }
   ],
   "facilities": {
@@ -609,63 +374,37 @@
         "id": "facilities/rooms:01-bridal-suite.webp",
         "relPath": "facilities/rooms/01-bridal-suite.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp",
-        "img": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "img": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "fallbackSrc": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "rasterPreview": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "srcset": [],
         "title": "Bridal Suite",
         "alt": "Bridal Suite",
         "label": "Bridal Suite",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       {
         "id": "facilities/rooms:02-guest-room.webp",
         "relPath": "facilities/rooms/02-guest-room.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp",
-        "img": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/rooms/02-guest-room.webp",
+        "img": "assets/media/facilities/rooms/02-guest-room.webp",
+        "fallbackSrc": "assets/media/facilities/rooms/02-guest-room.webp",
+        "rasterPreview": "assets/media/facilities/rooms/02-guest-room.webp",
+        "srcset": [],
         "title": "Guest Room",
         "alt": "Guest Room",
         "label": "Guest Room",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       }
     ],
     "parking": [
@@ -673,32 +412,19 @@
         "id": "facilities/parking:01-venue-parking.webp",
         "relPath": "facilities/parking/01-venue-parking.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp",
-        "img": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/parking/01-venue-parking.webp",
+        "img": "assets/media/facilities/parking/01-venue-parking.webp",
+        "fallbackSrc": "assets/media/facilities/parking/01-venue-parking.webp",
+        "rasterPreview": "assets/media/facilities/parking/01-venue-parking.webp",
+        "srcset": [],
         "title": "Venue Parking",
         "alt": "Venue Parking",
         "label": "Venue Parking",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       }
     ],
     "other": [
@@ -706,63 +432,37 @@
         "id": "facilities/other:01-accessibility-foyer.webp",
         "relPath": "facilities/other/01-accessibility-foyer.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp",
-        "img": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "img": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "fallbackSrc": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "rasterPreview": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "srcset": [],
         "title": "Accessibility Foyer",
         "alt": "Accessibility Foyer",
         "label": "Accessibility Foyer",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       {
         "id": "facilities/other:02-modern-facilities-lounge.webp",
         "relPath": "facilities/other/02-modern-facilities-lounge.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp",
-        "img": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "img": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "fallbackSrc": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "rasterPreview": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "srcset": [],
         "title": "Modern Facilities Lounge",
         "alt": "Modern Facilities Lounge",
         "label": "Modern Facilities Lounge",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       }
     ],
     "slots": {
@@ -770,187 +470,109 @@
         "id": "facilities/rooms:01-bridal-suite.webp",
         "relPath": "facilities/rooms/01-bridal-suite.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp",
-        "img": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "img": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "fallbackSrc": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "rasterPreview": "assets/media/facilities/rooms/01-bridal-suite.webp",
+        "srcset": [],
         "title": "Bridal Suite",
         "alt": "Bridal Suite",
         "label": "Bridal Suite",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "guestRooms": {
         "id": "facilities/rooms:02-guest-room.webp",
         "relPath": "facilities/rooms/02-guest-room.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp",
-        "img": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/rooms/02-guest-room.webp",
+        "img": "assets/media/facilities/rooms/02-guest-room.webp",
+        "fallbackSrc": "assets/media/facilities/rooms/02-guest-room.webp",
+        "rasterPreview": "assets/media/facilities/rooms/02-guest-room.webp",
+        "srcset": [],
         "title": "Guest Room",
         "alt": "Guest Room",
         "label": "Guest Room",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "parking": {
         "id": "facilities/parking:01-venue-parking.webp",
         "relPath": "facilities/parking/01-venue-parking.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp",
-        "img": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/parking/01-venue-parking.webp",
+        "img": "assets/media/facilities/parking/01-venue-parking.webp",
+        "fallbackSrc": "assets/media/facilities/parking/01-venue-parking.webp",
+        "rasterPreview": "assets/media/facilities/parking/01-venue-parking.webp",
+        "srcset": [],
         "title": "Venue Parking",
         "alt": "Venue Parking",
         "label": "Venue Parking",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "accessibility": {
         "id": "facilities/other:01-accessibility-foyer.webp",
         "relPath": "facilities/other/01-accessibility-foyer.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp",
-        "img": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "img": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "fallbackSrc": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "rasterPreview": "assets/media/facilities/other/01-accessibility-foyer.webp",
+        "srcset": [],
         "title": "Accessibility Foyer",
         "alt": "Accessibility Foyer",
         "label": "Accessibility Foyer",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "powerBackup": {
         "id": "facilities/other:02-modern-facilities-lounge.webp",
         "relPath": "facilities/other/02-modern-facilities-lounge.webp",
         "type": "image",
-        "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp",
-        "img": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp",
-        "fallbackSrc": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/fallback.jpg",
-        "avifSrc": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1280.avif",
-        "rasterPreview": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp"
-          }
-        ],
+        "src": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "img": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "fallbackSrc": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "rasterPreview": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
+        "srcset": [],
         "title": "Modern Facilities Lounge",
         "alt": "Modern Facilities Lounge",
         "label": "Modern Facilities Lounge",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "contactCard": {
         "id": "hall/after:01-night-hall.webp",
         "relPath": "hall/after/01-night-hall.webp",
         "type": "image",
-        "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp",
-        "img": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp",
-        "fallbackSrc": "assets/optimized/hall/after/01-night-hall-d8bb65b8/fallback.jpg",
-        "avifSrc": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1280.avif",
-        "rasterPreview": "assets/optimized/hall/after/01-night-hall-d8bb65b8/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp"
-          }
-        ],
+        "src": "assets/media/hall/after/01-night-hall.webp",
+        "img": "assets/media/hall/after/01-night-hall.webp",
+        "fallbackSrc": "assets/media/hall/after/01-night-hall.webp",
+        "rasterPreview": "assets/media/hall/after/01-night-hall.webp",
+        "srcset": [],
         "title": "Night Hall",
         "alt": "Night Hall",
         "label": "Night Hall",
         "width": 1600,
         "height": 1200,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       }
     }
   },
@@ -959,156 +581,91 @@
       "id": "home-cards:01-hall.webp",
       "relPath": "home-cards/01-hall.webp",
       "type": "image",
-      "src": "assets/optimized/home-cards/01-hall-6f455e71/w1600.webp",
-      "img": "assets/optimized/home-cards/01-hall-6f455e71/w1600.webp",
-      "fallbackSrc": "assets/optimized/home-cards/01-hall-6f455e71/fallback.jpg",
-      "avifSrc": "assets/optimized/home-cards/01-hall-6f455e71/w1280.avif",
-      "rasterPreview": "assets/optimized/home-cards/01-hall-6f455e71/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/home-cards/01-hall-6f455e71/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/home-cards/01-hall-6f455e71/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/home-cards/01-hall-6f455e71/w1600.webp"
-        }
-      ],
+      "src": "assets/media/home-cards/01-hall.webp",
+      "img": "assets/media/home-cards/01-hall.webp",
+      "fallbackSrc": "assets/media/home-cards/01-hall.webp",
+      "rasterPreview": "assets/media/home-cards/01-hall.webp",
+      "srcset": [],
       "title": "Hall",
       "alt": "Hall",
       "label": "Hall",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "dining": {
       "id": "home-cards:02-dining.webp",
       "relPath": "home-cards/02-dining.webp",
       "type": "image",
-      "src": "assets/optimized/home-cards/02-dining-9df44435/w1600.webp",
-      "img": "assets/optimized/home-cards/02-dining-9df44435/w1600.webp",
-      "fallbackSrc": "assets/optimized/home-cards/02-dining-9df44435/fallback.jpg",
-      "avifSrc": "assets/optimized/home-cards/02-dining-9df44435/w1280.avif",
-      "rasterPreview": "assets/optimized/home-cards/02-dining-9df44435/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/home-cards/02-dining-9df44435/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/home-cards/02-dining-9df44435/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/home-cards/02-dining-9df44435/w1600.webp"
-        }
-      ],
+      "src": "assets/media/home-cards/02-dining.webp",
+      "img": "assets/media/home-cards/02-dining.webp",
+      "fallbackSrc": "assets/media/home-cards/02-dining.webp",
+      "rasterPreview": "assets/media/home-cards/02-dining.webp",
+      "srcset": [],
       "title": "Dining",
       "alt": "Dining",
       "label": "Dining",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "facilities": {
       "id": "home-cards:03-accommodation.webp",
       "relPath": "home-cards/03-accommodation.webp",
       "type": "image",
-      "src": "assets/optimized/home-cards/03-accommodation-e0000699/w1600.webp",
-      "img": "assets/optimized/home-cards/03-accommodation-e0000699/w1600.webp",
-      "fallbackSrc": "assets/optimized/home-cards/03-accommodation-e0000699/fallback.jpg",
-      "avifSrc": "assets/optimized/home-cards/03-accommodation-e0000699/w1280.avif",
-      "rasterPreview": "assets/optimized/home-cards/03-accommodation-e0000699/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/home-cards/03-accommodation-e0000699/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/home-cards/03-accommodation-e0000699/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/home-cards/03-accommodation-e0000699/w1600.webp"
-        }
-      ],
+      "src": "assets/media/home-cards/03-accommodation.webp",
+      "img": "assets/media/home-cards/03-accommodation.webp",
+      "fallbackSrc": "assets/media/home-cards/03-accommodation.webp",
+      "rasterPreview": "assets/media/home-cards/03-accommodation.webp",
+      "srcset": [],
       "title": "Accommodation",
       "alt": "Accommodation",
       "label": "Accommodation",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "gallery": {
       "id": "home-cards:04-wedding-gallery.webp",
       "relPath": "home-cards/04-wedding-gallery.webp",
       "type": "image",
-      "src": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1600.webp",
-      "img": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1600.webp",
-      "fallbackSrc": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/fallback.jpg",
-      "avifSrc": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1280.avif",
-      "rasterPreview": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1600.webp"
-        }
-      ],
+      "src": "assets/media/home-cards/04-wedding-gallery.webp",
+      "img": "assets/media/home-cards/04-wedding-gallery.webp",
+      "fallbackSrc": "assets/media/home-cards/04-wedding-gallery.webp",
+      "rasterPreview": "assets/media/home-cards/04-wedding-gallery.webp",
+      "srcset": [],
       "title": "Wedding Gallery",
       "alt": "Wedding Gallery",
       "label": "Wedding Gallery",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     },
     "contact": {
       "id": "home-cards:05-entrance.webp",
       "relPath": "home-cards/05-entrance.webp",
       "type": "image",
-      "src": "assets/optimized/home-cards/05-entrance-ea02c2aa/w1600.webp",
-      "img": "assets/optimized/home-cards/05-entrance-ea02c2aa/w1600.webp",
-      "fallbackSrc": "assets/optimized/home-cards/05-entrance-ea02c2aa/fallback.jpg",
-      "avifSrc": "assets/optimized/home-cards/05-entrance-ea02c2aa/w1280.avif",
-      "rasterPreview": "assets/optimized/home-cards/05-entrance-ea02c2aa/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/home-cards/05-entrance-ea02c2aa/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/home-cards/05-entrance-ea02c2aa/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/home-cards/05-entrance-ea02c2aa/w1600.webp"
-        }
-      ],
+      "src": "assets/media/home-cards/05-entrance.webp",
+      "img": "assets/media/home-cards/05-entrance.webp",
+      "fallbackSrc": "assets/media/home-cards/05-entrance.webp",
+      "rasterPreview": "assets/media/home-cards/05-entrance.webp",
+      "srcset": [],
       "title": "Entrance",
       "alt": "Entrance",
       "label": "Entrance",
       "width": 1600,
       "height": 1200,
       "wide": false,
-      "isFallback": false
+      "isFallback": false,
+      "format": "webp"
     }
   },
   "gallery": [
@@ -1116,25 +673,11 @@
       "id": "gallery/weddings:01-traditional-muhurtham-mandapa.webp",
       "relPath": "gallery/weddings/01-traditional-muhurtham-mandapa.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1600.webp",
-      "img": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/weddings/01-traditional-muhurtham-mandapa.webp",
+      "img": "assets/media/gallery/weddings/01-traditional-muhurtham-mandapa.webp",
+      "fallbackSrc": "assets/media/gallery/weddings/01-traditional-muhurtham-mandapa.webp",
+      "rasterPreview": "assets/media/gallery/weddings/01-traditional-muhurtham-mandapa.webp",
+      "srcset": [],
       "title": "Traditional Muhurtham Mandapa",
       "alt": "Traditional Muhurtham Mandapa",
       "label": "Weddings",
@@ -1142,27 +685,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "weddings"
+      "cat": "weddings",
+      "format": "webp"
     },
     {
       "id": "gallery/weddings:02-sacred-homa-floral-arch.webp",
       "relPath": "gallery/weddings/02-sacred-homa-floral-arch.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.webp",
-      "img": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/weddings/02-sacred-homa-floral-arch.webp",
+      "img": "assets/media/gallery/weddings/02-sacred-homa-floral-arch.webp",
+      "fallbackSrc": "assets/media/gallery/weddings/02-sacred-homa-floral-arch.webp",
+      "rasterPreview": "assets/media/gallery/weddings/02-sacred-homa-floral-arch.webp",
+      "srcset": [],
       "title": "Sacred Homa Floral Arch",
       "alt": "Sacred Homa Floral Arch",
       "label": "Weddings",
@@ -1170,31 +704,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "weddings"
+      "cat": "weddings",
+      "format": "webp"
     },
     {
       "id": "gallery/weddings:03-ivory-jasmine-aisle.webp",
       "relPath": "gallery/weddings/03-ivory-jasmine-aisle.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1600.webp",
-      "img": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/weddings/03-ivory-jasmine-aisle.webp",
+      "img": "assets/media/gallery/weddings/03-ivory-jasmine-aisle.webp",
+      "fallbackSrc": "assets/media/gallery/weddings/03-ivory-jasmine-aisle.webp",
+      "rasterPreview": "assets/media/gallery/weddings/03-ivory-jasmine-aisle.webp",
+      "srcset": [],
       "title": "Ivory Jasmine Aisle",
       "alt": "Ivory Jasmine Aisle",
       "label": "Weddings",
@@ -1202,27 +723,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "weddings"
+      "cat": "weddings",
+      "format": "webp"
     },
     {
       "id": "gallery/weddings:04-kalasha-brass-ceremony.webp",
       "relPath": "gallery/weddings/04-kalasha-brass-ceremony.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.webp",
-      "img": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/weddings/04-kalasha-brass-ceremony.webp",
+      "img": "assets/media/gallery/weddings/04-kalasha-brass-ceremony.webp",
+      "fallbackSrc": "assets/media/gallery/weddings/04-kalasha-brass-ceremony.webp",
+      "rasterPreview": "assets/media/gallery/weddings/04-kalasha-brass-ceremony.webp",
+      "srcset": [],
       "title": "Kalasha Brass Ceremony",
       "alt": "Kalasha Brass Ceremony",
       "label": "Weddings",
@@ -1230,31 +742,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "weddings"
+      "cat": "weddings",
+      "format": "webp"
     },
     {
       "id": "gallery/weddings:05-morning-sunlit-weddings.webp",
       "relPath": "gallery/weddings/05-morning-sunlit-weddings.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1600.webp",
-      "img": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/weddings/05-morning-sunlit-weddings.webp",
+      "img": "assets/media/gallery/weddings/05-morning-sunlit-weddings.webp",
+      "fallbackSrc": "assets/media/gallery/weddings/05-morning-sunlit-weddings.webp",
+      "rasterPreview": "assets/media/gallery/weddings/05-morning-sunlit-weddings.webp",
+      "srcset": [],
       "title": "Morning Sunlit Weddings",
       "alt": "Morning Sunlit Weddings",
       "label": "Weddings",
@@ -1262,31 +761,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "weddings"
+      "cat": "weddings",
+      "format": "webp"
     },
     {
       "id": "gallery/receptions:01-evening-chandelier-reception.webp",
       "relPath": "gallery/receptions/01-evening-chandelier-reception.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1600.webp",
-      "img": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/receptions/01-evening-chandelier-reception.webp",
+      "img": "assets/media/gallery/receptions/01-evening-chandelier-reception.webp",
+      "fallbackSrc": "assets/media/gallery/receptions/01-evening-chandelier-reception.webp",
+      "rasterPreview": "assets/media/gallery/receptions/01-evening-chandelier-reception.webp",
+      "srcset": [],
       "title": "Evening Chandelier Reception",
       "alt": "Evening Chandelier Reception",
       "label": "Receptions",
@@ -1294,27 +780,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "receptions"
+      "cat": "receptions",
+      "format": "webp"
     },
     {
       "id": "gallery/receptions:02-grand-stage-floral-backdrop.webp",
       "relPath": "gallery/receptions/02-grand-stage-floral-backdrop.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.webp",
-      "img": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/receptions/02-grand-stage-floral-backdrop.webp",
+      "img": "assets/media/gallery/receptions/02-grand-stage-floral-backdrop.webp",
+      "fallbackSrc": "assets/media/gallery/receptions/02-grand-stage-floral-backdrop.webp",
+      "rasterPreview": "assets/media/gallery/receptions/02-grand-stage-floral-backdrop.webp",
+      "srcset": [],
       "title": "Grand Stage Floral Backdrop",
       "alt": "Grand Stage Floral Backdrop",
       "label": "Receptions",
@@ -1322,31 +799,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "receptions"
+      "cat": "receptions",
+      "format": "webp"
     },
     {
       "id": "gallery/receptions:03-candlelit-banquet-tables.webp",
       "relPath": "gallery/receptions/03-candlelit-banquet-tables.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1600.webp",
-      "img": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/receptions/03-candlelit-banquet-tables.webp",
+      "img": "assets/media/gallery/receptions/03-candlelit-banquet-tables.webp",
+      "fallbackSrc": "assets/media/gallery/receptions/03-candlelit-banquet-tables.webp",
+      "rasterPreview": "assets/media/gallery/receptions/03-candlelit-banquet-tables.webp",
+      "srcset": [],
       "title": "Candlelit Banquet Tables",
       "alt": "Candlelit Banquet Tables",
       "label": "Receptions",
@@ -1354,31 +818,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "receptions"
+      "cat": "receptions",
+      "format": "webp"
     },
     {
       "id": "gallery/receptions:04-golden-evening-stage.webp",
       "relPath": "gallery/receptions/04-golden-evening-stage.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1600.webp",
-      "img": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/receptions/04-golden-evening-stage.webp",
+      "img": "assets/media/gallery/receptions/04-golden-evening-stage.webp",
+      "fallbackSrc": "assets/media/gallery/receptions/04-golden-evening-stage.webp",
+      "rasterPreview": "assets/media/gallery/receptions/04-golden-evening-stage.webp",
+      "srcset": [],
       "title": "Golden Evening Stage",
       "alt": "Golden Evening Stage",
       "label": "Receptions",
@@ -1386,27 +837,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "receptions"
+      "cat": "receptions",
+      "format": "webp"
     },
     {
       "id": "gallery/receptions:05-family-seating-evening.webp",
       "relPath": "gallery/receptions/05-family-seating-evening.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.webp",
-      "img": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/receptions/05-family-seating-evening.webp",
+      "img": "assets/media/gallery/receptions/05-family-seating-evening.webp",
+      "fallbackSrc": "assets/media/gallery/receptions/05-family-seating-evening.webp",
+      "rasterPreview": "assets/media/gallery/receptions/05-family-seating-evening.webp",
+      "srcset": [],
       "title": "Family Seating Evening",
       "alt": "Family Seating Evening",
       "label": "Receptions",
@@ -1414,31 +856,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "receptions"
+      "cat": "receptions",
+      "format": "webp"
     },
     {
       "id": "gallery/mandapa:01-carved-teak-mandapa.webp",
       "relPath": "gallery/mandapa/01-carved-teak-mandapa.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1600.webp",
-      "img": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/mandapa/01-carved-teak-mandapa.webp",
+      "img": "assets/media/gallery/mandapa/01-carved-teak-mandapa.webp",
+      "fallbackSrc": "assets/media/gallery/mandapa/01-carved-teak-mandapa.webp",
+      "rasterPreview": "assets/media/gallery/mandapa/01-carved-teak-mandapa.webp",
+      "srcset": [],
       "title": "Carved Teak Mandapa",
       "alt": "Carved Teak Mandapa",
       "label": "Mandapa & Stage",
@@ -1446,27 +875,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "mandapa"
+      "cat": "mandapa",
+      "format": "webp"
     },
     {
       "id": "gallery/mandapa:02-brass-lamps-garland-pillars.webp",
       "relPath": "gallery/mandapa/02-brass-lamps-garland-pillars.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.webp",
-      "img": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/mandapa/02-brass-lamps-garland-pillars.webp",
+      "img": "assets/media/gallery/mandapa/02-brass-lamps-garland-pillars.webp",
+      "fallbackSrc": "assets/media/gallery/mandapa/02-brass-lamps-garland-pillars.webp",
+      "rasterPreview": "assets/media/gallery/mandapa/02-brass-lamps-garland-pillars.webp",
+      "srcset": [],
       "title": "Brass Lamps Garland Pillars",
       "alt": "Brass Lamps Garland Pillars",
       "label": "Mandapa & Stage",
@@ -1474,31 +894,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "mandapa"
+      "cat": "mandapa",
+      "format": "webp"
     },
     {
       "id": "gallery/mandapa:03-warm-lit-evening-mandapa.webp",
       "relPath": "gallery/mandapa/03-warm-lit-evening-mandapa.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1600.webp",
-      "img": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/mandapa/03-warm-lit-evening-mandapa.webp",
+      "img": "assets/media/gallery/mandapa/03-warm-lit-evening-mandapa.webp",
+      "fallbackSrc": "assets/media/gallery/mandapa/03-warm-lit-evening-mandapa.webp",
+      "rasterPreview": "assets/media/gallery/mandapa/03-warm-lit-evening-mandapa.webp",
+      "srcset": [],
       "title": "Warm Lit Evening Mandapa",
       "alt": "Warm Lit Evening Mandapa",
       "label": "Mandapa & Stage",
@@ -1506,27 +913,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "mandapa"
+      "cat": "mandapa",
+      "format": "webp"
     },
     {
       "id": "gallery/mandapa:04-floral-torana-closeup.webp",
       "relPath": "gallery/mandapa/04-floral-torana-closeup.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.webp",
-      "img": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/mandapa/04-floral-torana-closeup.webp",
+      "img": "assets/media/gallery/mandapa/04-floral-torana-closeup.webp",
+      "fallbackSrc": "assets/media/gallery/mandapa/04-floral-torana-closeup.webp",
+      "rasterPreview": "assets/media/gallery/mandapa/04-floral-torana-closeup.webp",
+      "srcset": [],
       "title": "Floral Torana Closeup",
       "alt": "Floral Torana Closeup",
       "label": "Mandapa & Stage",
@@ -1534,31 +932,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "mandapa"
+      "cat": "mandapa",
+      "format": "webp"
     },
     {
       "id": "gallery/hall:01-colonnade-perspective.webp",
       "relPath": "gallery/hall/01-colonnade-perspective.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1600.webp",
-      "img": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/hall/01-colonnade-perspective.webp",
+      "img": "assets/media/gallery/hall/01-colonnade-perspective.webp",
+      "fallbackSrc": "assets/media/gallery/hall/01-colonnade-perspective.webp",
+      "rasterPreview": "assets/media/gallery/hall/01-colonnade-perspective.webp",
+      "srcset": [],
       "title": "Colonnade Perspective",
       "alt": "Colonnade Perspective",
       "label": "Celebration Hall",
@@ -1566,27 +951,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "hall"
+      "cat": "hall",
+      "format": "webp"
     },
     {
       "id": "gallery/hall:02-chandeliers-coffered-ceiling.webp",
       "relPath": "gallery/hall/02-chandeliers-coffered-ceiling.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.webp",
-      "img": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/hall/02-chandeliers-coffered-ceiling.webp",
+      "img": "assets/media/gallery/hall/02-chandeliers-coffered-ceiling.webp",
+      "fallbackSrc": "assets/media/gallery/hall/02-chandeliers-coffered-ceiling.webp",
+      "rasterPreview": "assets/media/gallery/hall/02-chandeliers-coffered-ceiling.webp",
+      "srcset": [],
       "title": "Chandeliers Coffered Ceiling",
       "alt": "Chandeliers Coffered Ceiling",
       "label": "Celebration Hall",
@@ -1594,31 +970,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "hall"
+      "cat": "hall",
+      "format": "webp"
     },
     {
       "id": "gallery/hall:03-sunlit-balcony-overview.webp",
       "relPath": "gallery/hall/03-sunlit-balcony-overview.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1600.webp",
-      "img": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/hall/03-sunlit-balcony-overview.webp",
+      "img": "assets/media/gallery/hall/03-sunlit-balcony-overview.webp",
+      "fallbackSrc": "assets/media/gallery/hall/03-sunlit-balcony-overview.webp",
+      "rasterPreview": "assets/media/gallery/hall/03-sunlit-balcony-overview.webp",
+      "srcset": [],
       "title": "Sunlit Balcony Overview",
       "alt": "Sunlit Balcony Overview",
       "label": "Celebration Hall",
@@ -1626,27 +989,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "hall"
+      "cat": "hall",
+      "format": "webp"
     },
     {
       "id": "gallery/hall:04-marble-aisle-symmetry.webp",
       "relPath": "gallery/hall/04-marble-aisle-symmetry.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.webp",
-      "img": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/hall/04-marble-aisle-symmetry.webp",
+      "img": "assets/media/gallery/hall/04-marble-aisle-symmetry.webp",
+      "fallbackSrc": "assets/media/gallery/hall/04-marble-aisle-symmetry.webp",
+      "rasterPreview": "assets/media/gallery/hall/04-marble-aisle-symmetry.webp",
+      "srcset": [],
       "title": "Marble Aisle Symmetry",
       "alt": "Marble Aisle Symmetry",
       "label": "Celebration Hall",
@@ -1654,31 +1008,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "hall"
+      "cat": "hall",
+      "format": "webp"
     },
     {
       "id": "gallery/hall:05-evening-hall-lighting.webp",
       "relPath": "gallery/hall/05-evening-hall-lighting.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1600.webp",
-      "img": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/hall/05-evening-hall-lighting.webp",
+      "img": "assets/media/gallery/hall/05-evening-hall-lighting.webp",
+      "fallbackSrc": "assets/media/gallery/hall/05-evening-hall-lighting.webp",
+      "rasterPreview": "assets/media/gallery/hall/05-evening-hall-lighting.webp",
+      "srcset": [],
       "title": "Evening Hall Lighting",
       "alt": "Evening Hall Lighting",
       "label": "Celebration Hall",
@@ -1686,31 +1027,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "hall"
+      "cat": "hall",
+      "format": "webp"
     },
     {
       "id": "gallery/dining:01-banquet-dining-rows.webp",
       "relPath": "gallery/dining/01-banquet-dining-rows.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1600.webp",
-      "img": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/dining/01-banquet-dining-rows.webp",
+      "img": "assets/media/gallery/dining/01-banquet-dining-rows.webp",
+      "fallbackSrc": "assets/media/gallery/dining/01-banquet-dining-rows.webp",
+      "rasterPreview": "assets/media/gallery/dining/01-banquet-dining-rows.webp",
+      "srcset": [],
       "title": "Banquet Dining Rows",
       "alt": "Banquet Dining Rows",
       "label": "Dining",
@@ -1718,27 +1046,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "dining"
+      "cat": "dining",
+      "format": "webp"
     },
     {
       "id": "gallery/dining:02-brass-vessels-banana-leaf.webp",
       "relPath": "gallery/dining/02-brass-vessels-banana-leaf.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.webp",
-      "img": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/dining/02-brass-vessels-banana-leaf.webp",
+      "img": "assets/media/gallery/dining/02-brass-vessels-banana-leaf.webp",
+      "fallbackSrc": "assets/media/gallery/dining/02-brass-vessels-banana-leaf.webp",
+      "rasterPreview": "assets/media/gallery/dining/02-brass-vessels-banana-leaf.webp",
+      "srcset": [],
       "title": "Brass Vessels Banana Leaf",
       "alt": "Brass Vessels Banana Leaf",
       "label": "Dining",
@@ -1746,31 +1065,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "dining"
+      "cat": "dining",
+      "format": "webp"
     },
     {
       "id": "gallery/dining:03-live-dosa-beverage-bay.webp",
       "relPath": "gallery/dining/03-live-dosa-beverage-bay.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1600.webp",
-      "img": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/dining/03-live-dosa-beverage-bay.webp",
+      "img": "assets/media/gallery/dining/03-live-dosa-beverage-bay.webp",
+      "fallbackSrc": "assets/media/gallery/dining/03-live-dosa-beverage-bay.webp",
+      "rasterPreview": "assets/media/gallery/dining/03-live-dosa-beverage-bay.webp",
+      "srcset": [],
       "title": "Live Dosa Beverage Bay",
       "alt": "Live Dosa Beverage Bay",
       "label": "Dining",
@@ -1778,27 +1084,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "dining"
+      "cat": "dining",
+      "format": "webp"
     },
     {
       "id": "gallery/dining:04-dessert-sweets-counter.webp",
       "relPath": "gallery/dining/04-dessert-sweets-counter.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.webp",
-      "img": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/dining/04-dessert-sweets-counter.webp",
+      "img": "assets/media/gallery/dining/04-dessert-sweets-counter.webp",
+      "fallbackSrc": "assets/media/gallery/dining/04-dessert-sweets-counter.webp",
+      "rasterPreview": "assets/media/gallery/dining/04-dessert-sweets-counter.webp",
+      "srcset": [],
       "title": "Dessert Sweets Counter",
       "alt": "Dessert Sweets Counter",
       "label": "Dining",
@@ -1806,27 +1103,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "dining"
+      "cat": "dining",
+      "format": "webp"
     },
     {
       "id": "gallery/rooms:01-bridal-vanity-mirror.webp",
       "relPath": "gallery/rooms/01-bridal-vanity-mirror.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.webp",
-      "img": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/rooms/01-bridal-vanity-mirror.webp",
+      "img": "assets/media/gallery/rooms/01-bridal-vanity-mirror.webp",
+      "fallbackSrc": "assets/media/gallery/rooms/01-bridal-vanity-mirror.webp",
+      "rasterPreview": "assets/media/gallery/rooms/01-bridal-vanity-mirror.webp",
+      "srcset": [],
       "title": "Bridal Vanity Mirror",
       "alt": "Bridal Vanity Mirror",
       "label": "Rooms",
@@ -1834,31 +1122,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "rooms"
+      "cat": "rooms",
+      "format": "webp"
     },
     {
       "id": "gallery/rooms:02-royal-guest-suite.webp",
       "relPath": "gallery/rooms/02-royal-guest-suite.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1600.webp",
-      "img": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/rooms/02-royal-guest-suite.webp",
+      "img": "assets/media/gallery/rooms/02-royal-guest-suite.webp",
+      "fallbackSrc": "assets/media/gallery/rooms/02-royal-guest-suite.webp",
+      "rasterPreview": "assets/media/gallery/rooms/02-royal-guest-suite.webp",
+      "srcset": [],
       "title": "Royal Guest Suite",
       "alt": "Royal Guest Suite",
       "label": "Rooms",
@@ -1866,31 +1141,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "rooms"
+      "cat": "rooms",
+      "format": "webp"
     },
     {
       "id": "gallery/rooms:03-groom-waiting-lounge.webp",
       "relPath": "gallery/rooms/03-groom-waiting-lounge.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1600.webp",
-      "img": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/rooms/03-groom-waiting-lounge.webp",
+      "img": "assets/media/gallery/rooms/03-groom-waiting-lounge.webp",
+      "fallbackSrc": "assets/media/gallery/rooms/03-groom-waiting-lounge.webp",
+      "rasterPreview": "assets/media/gallery/rooms/03-groom-waiting-lounge.webp",
+      "srcset": [],
       "title": "Groom Waiting Lounge",
       "alt": "Groom Waiting Lounge",
       "label": "Rooms",
@@ -1898,27 +1160,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "rooms"
+      "cat": "rooms",
+      "format": "webp"
     },
     {
       "id": "gallery/rooms:04-family-dressing-parlor.webp",
       "relPath": "gallery/rooms/04-family-dressing-parlor.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.webp",
-      "img": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/rooms/04-family-dressing-parlor.webp",
+      "img": "assets/media/gallery/rooms/04-family-dressing-parlor.webp",
+      "fallbackSrc": "assets/media/gallery/rooms/04-family-dressing-parlor.webp",
+      "rasterPreview": "assets/media/gallery/rooms/04-family-dressing-parlor.webp",
+      "srcset": [],
       "title": "Family Dressing Parlor",
       "alt": "Family Dressing Parlor",
       "label": "Rooms",
@@ -1926,31 +1179,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "rooms"
+      "cat": "rooms",
+      "format": "webp"
     },
     {
       "id": "gallery/exterior:01-porte-cochere-arrival.webp",
       "relPath": "gallery/exterior/01-porte-cochere-arrival.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1600.webp",
-      "img": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/exterior/01-porte-cochere-arrival.webp",
+      "img": "assets/media/gallery/exterior/01-porte-cochere-arrival.webp",
+      "fallbackSrc": "assets/media/gallery/exterior/01-porte-cochere-arrival.webp",
+      "rasterPreview": "assets/media/gallery/exterior/01-porte-cochere-arrival.webp",
+      "srcset": [],
       "title": "Porte Cochere Arrival",
       "alt": "Porte Cochere Arrival",
       "label": "Exterior",
@@ -1958,31 +1198,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "exterior"
+      "cat": "exterior",
+      "format": "webp"
     },
     {
       "id": "gallery/exterior:02-illuminated-night-facade.webp",
       "relPath": "gallery/exterior/02-illuminated-night-facade.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1600.webp",
-      "img": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/exterior/02-illuminated-night-facade.webp",
+      "img": "assets/media/gallery/exterior/02-illuminated-night-facade.webp",
+      "fallbackSrc": "assets/media/gallery/exterior/02-illuminated-night-facade.webp",
+      "rasterPreview": "assets/media/gallery/exterior/02-illuminated-night-facade.webp",
+      "srcset": [],
       "title": "Illuminated Night Facade",
       "alt": "Illuminated Night Facade",
       "label": "Exterior",
@@ -1990,27 +1217,18 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "exterior"
+      "cat": "exterior",
+      "format": "webp"
     },
     {
       "id": "gallery/exterior:03-courtyard-palm-walkway.webp",
       "relPath": "gallery/exterior/03-courtyard-palm-walkway.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.webp",
-      "img": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/exterior/03-courtyard-palm-walkway.webp",
+      "img": "assets/media/gallery/exterior/03-courtyard-palm-walkway.webp",
+      "fallbackSrc": "assets/media/gallery/exterior/03-courtyard-palm-walkway.webp",
+      "rasterPreview": "assets/media/gallery/exterior/03-courtyard-palm-walkway.webp",
+      "srcset": [],
       "title": "Courtyard Palm Walkway",
       "alt": "Courtyard Palm Walkway",
       "label": "Exterior",
@@ -2018,27 +1236,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "exterior"
+      "cat": "exterior",
+      "format": "webp"
     },
     {
       "id": "gallery/exterior:04-teakwood-entrance-doors.webp",
       "relPath": "gallery/exterior/04-teakwood-entrance-doors.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.webp",
-      "img": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.webp",
-      "fallbackSrc": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.avif",
-      "rasterPreview": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w640.webp"
-        },
-        {
-          "width": 1200,
-          "src": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.webp"
-        }
-      ],
+      "src": "assets/media/gallery/exterior/04-teakwood-entrance-doors.webp",
+      "img": "assets/media/gallery/exterior/04-teakwood-entrance-doors.webp",
+      "fallbackSrc": "assets/media/gallery/exterior/04-teakwood-entrance-doors.webp",
+      "rasterPreview": "assets/media/gallery/exterior/04-teakwood-entrance-doors.webp",
+      "srcset": [],
       "title": "Teakwood Entrance Doors",
       "alt": "Teakwood Entrance Doors",
       "label": "Exterior",
@@ -2046,31 +1255,18 @@
       "height": 1500,
       "wide": false,
       "isFallback": false,
-      "cat": "exterior"
+      "cat": "exterior",
+      "format": "webp"
     },
     {
       "id": "gallery/exterior:05-landscaped-driveway.webp",
       "relPath": "gallery/exterior/05-landscaped-driveway.webp",
       "type": "image",
-      "src": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1600.webp",
-      "img": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1600.webp",
-      "fallbackSrc": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/fallback.jpg",
-      "avifSrc": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1280.avif",
-      "rasterPreview": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/fallback.jpg",
-      "srcset": [
-        {
-          "width": 640,
-          "src": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w640.webp"
-        },
-        {
-          "width": 1280,
-          "src": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1280.webp"
-        },
-        {
-          "width": 1600,
-          "src": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1600.webp"
-        }
-      ],
+      "src": "assets/media/gallery/exterior/05-landscaped-driveway.webp",
+      "img": "assets/media/gallery/exterior/05-landscaped-driveway.webp",
+      "fallbackSrc": "assets/media/gallery/exterior/05-landscaped-driveway.webp",
+      "rasterPreview": "assets/media/gallery/exterior/05-landscaped-driveway.webp",
+      "srcset": [],
       "title": "Landscaped Driveway",
       "alt": "Landscaped Driveway",
       "label": "Exterior",
@@ -2078,88 +1274,63 @@
       "height": 1200,
       "wide": false,
       "isFallback": false,
-      "cat": "exterior"
+      "cat": "exterior",
+      "format": "webp"
     }
   ],
   "presenter": {
     "en": {
       "video": "",
-      "poster": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1600.webp",
+      "poster": "assets/media/presenter/en/01-presenter-en-preview.webp",
       "captions": "",
       "image": {
         "id": "presenter/en:01-presenter-en-preview.webp",
         "relPath": "presenter/en/01-presenter-en-preview.webp",
         "type": "image",
-        "src": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1600.webp",
-        "img": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1600.webp",
-        "fallbackSrc": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/fallback.jpg",
-        "avifSrc": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1280.avif",
-        "rasterPreview": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1600.webp"
-          }
-        ],
+        "src": "assets/media/presenter/en/01-presenter-en-preview.webp",
+        "img": "assets/media/presenter/en/01-presenter-en-preview.webp",
+        "fallbackSrc": "assets/media/presenter/en/01-presenter-en-preview.webp",
+        "rasterPreview": "assets/media/presenter/en/01-presenter-en-preview.webp",
+        "srcset": [],
         "title": "Presenter En Preview",
         "alt": "Presenter En Preview",
         "label": "Presenter En Preview",
         "width": 1600,
         "height": 900,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "hasVideo": false
     },
     "kn": {
       "video": "",
-      "poster": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1600.webp",
+      "poster": "assets/media/presenter/kn/01-presenter-kn-preview.webp",
       "captions": "",
       "image": {
         "id": "presenter/kn:01-presenter-kn-preview.webp",
         "relPath": "presenter/kn/01-presenter-kn-preview.webp",
         "type": "image",
-        "src": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1600.webp",
-        "img": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1600.webp",
-        "fallbackSrc": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/fallback.jpg",
-        "avifSrc": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1280.avif",
-        "rasterPreview": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/fallback.jpg",
-        "srcset": [
-          {
-            "width": 640,
-            "src": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w640.webp"
-          },
-          {
-            "width": 1280,
-            "src": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1280.webp"
-          },
-          {
-            "width": 1600,
-            "src": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1600.webp"
-          }
-        ],
+        "src": "assets/media/presenter/kn/01-presenter-kn-preview.webp",
+        "img": "assets/media/presenter/kn/01-presenter-kn-preview.webp",
+        "fallbackSrc": "assets/media/presenter/kn/01-presenter-kn-preview.webp",
+        "rasterPreview": "assets/media/presenter/kn/01-presenter-kn-preview.webp",
+        "srcset": [],
         "title": "Presenter Kn Preview",
         "alt": "Presenter Kn Preview",
         "label": "Presenter Kn Preview",
         "width": 1600,
         "height": 900,
         "wide": false,
-        "isFallback": false
+        "isFallback": false,
+        "format": "webp"
       },
       "hasVideo": false
     }
   },
   "virtualTour": {
     "video": "",
-    "poster": "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/w1280.webp",
+    "poster": "assets/media/virtual-tour/thumbnails/01-entrance-welcome-porch.webp",
     "captions": "",
     "hasVideo": false,
     "chapters": [
@@ -2167,41 +1338,46 @@
         "title": "Entrance & Welcome Porch",
         "time": 0,
         "label": "0:00",
-        "img": "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/w1280.webp",
-        "fallbackSrc": "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/fallback.jpg",
-        "alt": "Entrance Welcome Porch"
+        "img": "assets/media/virtual-tour/thumbnails/01-entrance-welcome-porch.webp",
+        "fallbackSrc": "assets/media/virtual-tour/thumbnails/01-entrance-welcome-porch.webp",
+        "alt": "Entrance Welcome Porch",
+        "relPath": "virtual-tour/thumbnails/01-entrance-welcome-porch.webp"
       },
       {
         "title": "Celebration Hall",
         "time": 30,
         "label": "0:30",
-        "img": "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/w1280.webp",
-        "fallbackSrc": "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/fallback.jpg",
-        "alt": "Celebration Hall"
+        "img": "assets/media/virtual-tour/thumbnails/02-celebration-hall.webp",
+        "fallbackSrc": "assets/media/virtual-tour/thumbnails/02-celebration-hall.webp",
+        "alt": "Celebration Hall",
+        "relPath": "virtual-tour/thumbnails/02-celebration-hall.webp"
       },
       {
         "title": "Dining Hall",
         "time": 75,
         "label": "1:15",
-        "img": "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/w1280.webp",
-        "fallbackSrc": "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/fallback.jpg",
-        "alt": "Dining Hall"
+        "img": "assets/media/virtual-tour/thumbnails/03-dining-hall.webp",
+        "fallbackSrc": "assets/media/virtual-tour/thumbnails/03-dining-hall.webp",
+        "alt": "Dining Hall",
+        "relPath": "virtual-tour/thumbnails/03-dining-hall.webp"
       },
       {
         "title": "Guest Rooms",
         "time": 110,
         "label": "1:50",
-        "img": "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/w1280.webp",
-        "fallbackSrc": "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/fallback.jpg",
-        "alt": "Guest Rooms"
+        "img": "assets/media/virtual-tour/thumbnails/04-guest-rooms.webp",
+        "fallbackSrc": "assets/media/virtual-tour/thumbnails/04-guest-rooms.webp",
+        "alt": "Guest Rooms",
+        "relPath": "virtual-tour/thumbnails/04-guest-rooms.webp"
       },
       {
         "title": "Parking & Arrival",
         "time": 135,
         "label": "2:15",
-        "img": "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/w1280.webp",
-        "fallbackSrc": "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/fallback.jpg",
-        "alt": "Parking Arrival"
+        "img": "assets/media/virtual-tour/thumbnails/05-parking-arrival.webp",
+        "fallbackSrc": "assets/media/virtual-tour/thumbnails/05-parking-arrival.webp",
+        "alt": "Parking Arrival",
+        "relPath": "virtual-tour/thumbnails/05-parking-arrival.webp"
       }
     ]
   },
@@ -2210,11 +1386,10 @@
       "id": "fallback:default.svg",
       "relPath": "fallback/default.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/default-33816c40/vector.svg",
-      "img": "assets/optimized/fallback/default-33816c40/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/default-33816c40/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/default-33816c40/w1280.webp",
+      "src": "assets/media/fallback/default.svg",
+      "img": "assets/media/fallback/default.svg",
+      "fallbackSrc": "assets/media/fallback/default.svg",
+      "rasterPreview": "assets/media/fallback/default.svg",
       "srcset": [],
       "title": "Default",
       "alt": "Default",
@@ -2228,11 +1403,10 @@
       "id": "fallback:dining.svg",
       "relPath": "fallback/dining.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/dining-11e6526d/vector.svg",
-      "img": "assets/optimized/fallback/dining-11e6526d/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/dining-11e6526d/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/dining-11e6526d/w1280.webp",
+      "src": "assets/media/fallback/dining.svg",
+      "img": "assets/media/fallback/dining.svg",
+      "fallbackSrc": "assets/media/fallback/dining.svg",
+      "rasterPreview": "assets/media/fallback/dining.svg",
       "srcset": [],
       "title": "Dining",
       "alt": "Dining",
@@ -2246,11 +1420,10 @@
       "id": "fallback:facilities.svg",
       "relPath": "fallback/facilities.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/facilities-3de0498e/vector.svg",
-      "img": "assets/optimized/fallback/facilities-3de0498e/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/facilities-3de0498e/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/facilities-3de0498e/w1280.webp",
+      "src": "assets/media/fallback/facilities.svg",
+      "img": "assets/media/fallback/facilities.svg",
+      "fallbackSrc": "assets/media/fallback/facilities.svg",
+      "rasterPreview": "assets/media/fallback/facilities.svg",
       "srcset": [],
       "title": "Facilities",
       "alt": "Facilities",
@@ -2264,11 +1437,10 @@
       "id": "fallback:gallery.svg",
       "relPath": "fallback/gallery.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/gallery-9853817f/vector.svg",
-      "img": "assets/optimized/fallback/gallery-9853817f/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/gallery-9853817f/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/gallery-9853817f/w1280.webp",
+      "src": "assets/media/fallback/gallery.svg",
+      "img": "assets/media/fallback/gallery.svg",
+      "fallbackSrc": "assets/media/fallback/gallery.svg",
+      "rasterPreview": "assets/media/fallback/gallery.svg",
       "srcset": [],
       "title": "Gallery",
       "alt": "Gallery",
@@ -2282,11 +1454,10 @@
       "id": "fallback:hall-day.svg",
       "relPath": "fallback/hall-day.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/hall-day-901080f1/vector.svg",
-      "img": "assets/optimized/fallback/hall-day-901080f1/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/hall-day-901080f1/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/hall-day-901080f1/w1280.webp",
+      "src": "assets/media/fallback/hall-day.svg",
+      "img": "assets/media/fallback/hall-day.svg",
+      "fallbackSrc": "assets/media/fallback/hall-day.svg",
+      "rasterPreview": "assets/media/fallback/hall-day.svg",
       "srcset": [],
       "title": "Hall Day",
       "alt": "Hall Day",
@@ -2300,11 +1471,10 @@
       "id": "fallback:hall-night.svg",
       "relPath": "fallback/hall-night.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/hall-night-c86088a6/vector.svg",
-      "img": "assets/optimized/fallback/hall-night-c86088a6/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/hall-night-c86088a6/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/hall-night-c86088a6/w1280.webp",
+      "src": "assets/media/fallback/hall-night.svg",
+      "img": "assets/media/fallback/hall-night.svg",
+      "fallbackSrc": "assets/media/fallback/hall-night.svg",
+      "rasterPreview": "assets/media/fallback/hall-night.svg",
       "srcset": [],
       "title": "Hall Night",
       "alt": "Hall Night",
@@ -2318,11 +1488,10 @@
       "id": "fallback:hero.svg",
       "relPath": "fallback/hero.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/hero-bcdfb364/vector.svg",
-      "img": "assets/optimized/fallback/hero-bcdfb364/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/hero-bcdfb364/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/hero-bcdfb364/w1280.webp",
+      "src": "assets/media/fallback/hero.svg",
+      "img": "assets/media/fallback/hero.svg",
+      "fallbackSrc": "assets/media/fallback/hero.svg",
+      "rasterPreview": "assets/media/fallback/hero.svg",
       "srcset": [],
       "title": "Hero",
       "alt": "Hero",
@@ -2336,11 +1505,10 @@
       "id": "fallback:offer.svg",
       "relPath": "fallback/offer.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/offer-9a69d7a0/vector.svg",
-      "img": "assets/optimized/fallback/offer-9a69d7a0/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/offer-9a69d7a0/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/offer-9a69d7a0/w1280.webp",
+      "src": "assets/media/fallback/offer.svg",
+      "img": "assets/media/fallback/offer.svg",
+      "fallbackSrc": "assets/media/fallback/offer.svg",
+      "rasterPreview": "assets/media/fallback/offer.svg",
       "srcset": [],
       "title": "Offer",
       "alt": "Offer",
@@ -2354,11 +1522,10 @@
       "id": "fallback:seo.svg",
       "relPath": "fallback/seo.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/seo-1c5df352/vector.svg",
-      "img": "assets/optimized/fallback/seo-1c5df352/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/seo-1c5df352/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/seo-1c5df352/w1280.webp",
+      "src": "assets/media/fallback/seo.svg",
+      "img": "assets/media/fallback/seo.svg",
+      "fallbackSrc": "assets/media/fallback/seo.svg",
+      "rasterPreview": "assets/media/fallback/seo.svg",
       "srcset": [],
       "title": "Seo",
       "alt": "Seo",
@@ -2372,11 +1539,10 @@
       "id": "fallback:video-poster.svg",
       "relPath": "fallback/video-poster.svg",
       "type": "image",
-      "src": "assets/optimized/fallback/video-poster-6c7fdeb4/vector.svg",
-      "img": "assets/optimized/fallback/video-poster-6c7fdeb4/vector.svg",
-      "fallbackSrc": "assets/optimized/fallback/video-poster-6c7fdeb4/fallback.jpg",
-      "avifSrc": null,
-      "rasterPreview": "assets/optimized/fallback/video-poster-6c7fdeb4/w1280.webp",
+      "src": "assets/media/fallback/video-poster.svg",
+      "img": "assets/media/fallback/video-poster.svg",
+      "fallbackSrc": "assets/media/fallback/video-poster.svg",
+      "rasterPreview": "assets/media/fallback/video-poster.svg",
       "srcset": [],
       "title": "Video Poster",
       "alt": "Video Poster",
@@ -2396,8 +1562,8 @@
       "kind": "image",
       "format": "png",
       "ext": "png",
-      "size": 46174,
-      "optimizedSize": 3258,
+      "size": 1276924,
+      "optimizedSize": 1276924,
       "width": 256,
       "height": 256,
       "duration": 0,
@@ -2405,11 +1571,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/branding/favicon-044190d1/w256.webp",
-        "assets/optimized/branding/favicon-044190d1/w256.avif",
-        "assets/optimized/branding/favicon-044190d1/fallback.jpg"
+        "assets/media/branding/favicon.png"
       ],
-      "previewUrl": "assets/optimized/branding/favicon-044190d1/w256.webp",
+      "previewUrl": "assets/media/branding/favicon.png",
       "videoUrl": null,
       "meta": {}
     },
@@ -2421,8 +1585,8 @@
       "kind": "image",
       "format": "webp",
       "ext": "webp",
-      "size": 20710,
-      "optimizedSize": 17242,
+      "size": 345192,
+      "optimizedSize": 345192,
       "width": 1024,
       "height": 1024,
       "duration": 0,
@@ -2430,12 +1594,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/branding/logo-5b576062/w640.webp",
-        "assets/optimized/branding/logo-5b576062/w1024.webp",
-        "assets/optimized/branding/logo-5b576062/w1024.avif",
-        "assets/optimized/branding/logo-5b576062/fallback.jpg"
+        "assets/media/branding/logo.webp"
       ],
-      "previewUrl": "assets/optimized/branding/logo-5b576062/w1024.webp",
+      "previewUrl": "assets/media/branding/logo.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2448,7 +1609,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 266834,
-      "optimizedSize": 251866,
+      "optimizedSize": 266834,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2456,13 +1617,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w640.webp",
-        "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1280.webp",
-        "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1600.webp",
-        "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1280.avif",
-        "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/fallback.jpg"
+        "assets/media/dining/01-grand-dining-hall.webp"
       ],
-      "previewUrl": "assets/optimized/dining/01-grand-dining-hall-0eb6a7fb/w1600.webp",
+      "previewUrl": "assets/media/dining/01-grand-dining-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2475,7 +1632,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 330636,
-      "optimizedSize": 304462,
+      "optimizedSize": 330636,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2483,13 +1640,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w640.webp",
-        "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1280.webp",
-        "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1600.webp",
-        "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1280.avif",
-        "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/fallback.jpg"
+        "assets/media/dining/02-traditional-banana-leaf-meal.webp"
       ],
-      "previewUrl": "assets/optimized/dining/02-traditional-banana-leaf-meal-81d1181d/w1600.webp",
+      "previewUrl": "assets/media/dining/02-traditional-banana-leaf-meal.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2502,7 +1655,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 295162,
-      "optimizedSize": 286094,
+      "optimizedSize": 295162,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2510,13 +1663,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/dining/03-premium-buffet-e79bc760/w640.webp",
-        "assets/optimized/dining/03-premium-buffet-e79bc760/w1280.webp",
-        "assets/optimized/dining/03-premium-buffet-e79bc760/w1600.webp",
-        "assets/optimized/dining/03-premium-buffet-e79bc760/w1280.avif",
-        "assets/optimized/dining/03-premium-buffet-e79bc760/fallback.jpg"
+        "assets/media/dining/03-premium-buffet.webp"
       ],
-      "previewUrl": "assets/optimized/dining/03-premium-buffet-e79bc760/w1600.webp",
+      "previewUrl": "assets/media/dining/03-premium-buffet.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2529,7 +1678,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 157240,
-      "optimizedSize": 141884,
+      "optimizedSize": 157240,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2537,13 +1686,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w640.webp",
-        "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1280.webp",
-        "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp",
-        "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1280.avif",
-        "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/fallback.jpg"
+        "assets/media/facilities/other/01-accessibility-foyer.webp"
       ],
-      "previewUrl": "assets/optimized/facilities/other/01-accessibility-foyer-dedfcbad/w1600.webp",
+      "previewUrl": "assets/media/facilities/other/01-accessibility-foyer.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2556,7 +1701,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 358730,
-      "optimizedSize": 340026,
+      "optimizedSize": 358730,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2564,13 +1709,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w640.webp",
-        "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1280.webp",
-        "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp",
-        "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1280.avif",
-        "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/fallback.jpg"
+        "assets/media/facilities/other/02-modern-facilities-lounge.webp"
       ],
-      "previewUrl": "assets/optimized/facilities/other/02-modern-facilities-lounge-1db3b04f/w1600.webp",
+      "previewUrl": "assets/media/facilities/other/02-modern-facilities-lounge.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2583,7 +1724,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 187312,
-      "optimizedSize": 172110,
+      "optimizedSize": 187312,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2591,13 +1732,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w640.webp",
-        "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1280.webp",
-        "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp",
-        "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1280.avif",
-        "assets/optimized/facilities/parking/01-venue-parking-2d13794c/fallback.jpg"
+        "assets/media/facilities/parking/01-venue-parking.webp"
       ],
-      "previewUrl": "assets/optimized/facilities/parking/01-venue-parking-2d13794c/w1600.webp",
+      "previewUrl": "assets/media/facilities/parking/01-venue-parking.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2610,7 +1747,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 240016,
-      "optimizedSize": 198110,
+      "optimizedSize": 240016,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2618,13 +1755,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w640.webp",
-        "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1280.webp",
-        "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp",
-        "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1280.avif",
-        "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/fallback.jpg"
+        "assets/media/facilities/rooms/01-bridal-suite.webp"
       ],
-      "previewUrl": "assets/optimized/facilities/rooms/01-bridal-suite-a688ade0/w1600.webp",
+      "previewUrl": "assets/media/facilities/rooms/01-bridal-suite.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2637,7 +1770,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 202270,
-      "optimizedSize": 164862,
+      "optimizedSize": 202270,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2645,13 +1778,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w640.webp",
-        "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1280.webp",
-        "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp",
-        "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1280.avif",
-        "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/fallback.jpg"
+        "assets/media/facilities/rooms/02-guest-room.webp"
       ],
-      "previewUrl": "assets/optimized/facilities/rooms/02-guest-room-914c1c7c/w1600.webp",
+      "previewUrl": "assets/media/facilities/rooms/02-guest-room.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2672,11 +1801,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/default-33816c40/vector.svg",
-        "assets/optimized/fallback/default-33816c40/w1280.webp",
-        "assets/optimized/fallback/default-33816c40/fallback.jpg"
+        "assets/media/fallback/default.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/default-33816c40/vector.svg",
+      "previewUrl": "assets/media/fallback/default.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2697,11 +1824,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/dining-11e6526d/vector.svg",
-        "assets/optimized/fallback/dining-11e6526d/w1280.webp",
-        "assets/optimized/fallback/dining-11e6526d/fallback.jpg"
+        "assets/media/fallback/dining.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/dining-11e6526d/vector.svg",
+      "previewUrl": "assets/media/fallback/dining.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2722,11 +1847,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/facilities-3de0498e/vector.svg",
-        "assets/optimized/fallback/facilities-3de0498e/w1280.webp",
-        "assets/optimized/fallback/facilities-3de0498e/fallback.jpg"
+        "assets/media/fallback/facilities.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/facilities-3de0498e/vector.svg",
+      "previewUrl": "assets/media/fallback/facilities.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2747,11 +1870,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/gallery-9853817f/vector.svg",
-        "assets/optimized/fallback/gallery-9853817f/w1280.webp",
-        "assets/optimized/fallback/gallery-9853817f/fallback.jpg"
+        "assets/media/fallback/gallery.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/gallery-9853817f/vector.svg",
+      "previewUrl": "assets/media/fallback/gallery.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2772,11 +1893,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/hall-day-901080f1/vector.svg",
-        "assets/optimized/fallback/hall-day-901080f1/w1280.webp",
-        "assets/optimized/fallback/hall-day-901080f1/fallback.jpg"
+        "assets/media/fallback/hall-day.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/hall-day-901080f1/vector.svg",
+      "previewUrl": "assets/media/fallback/hall-day.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2797,11 +1916,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/hall-night-c86088a6/vector.svg",
-        "assets/optimized/fallback/hall-night-c86088a6/w1280.webp",
-        "assets/optimized/fallback/hall-night-c86088a6/fallback.jpg"
+        "assets/media/fallback/hall-night.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/hall-night-c86088a6/vector.svg",
+      "previewUrl": "assets/media/fallback/hall-night.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2822,11 +1939,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/hero-bcdfb364/vector.svg",
-        "assets/optimized/fallback/hero-bcdfb364/w1280.webp",
-        "assets/optimized/fallback/hero-bcdfb364/fallback.jpg"
+        "assets/media/fallback/hero.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/hero-bcdfb364/vector.svg",
+      "previewUrl": "assets/media/fallback/hero.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2847,11 +1962,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/offer-9a69d7a0/vector.svg",
-        "assets/optimized/fallback/offer-9a69d7a0/w1280.webp",
-        "assets/optimized/fallback/offer-9a69d7a0/fallback.jpg"
+        "assets/media/fallback/offer.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/offer-9a69d7a0/vector.svg",
+      "previewUrl": "assets/media/fallback/offer.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2872,11 +1985,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/seo-1c5df352/vector.svg",
-        "assets/optimized/fallback/seo-1c5df352/w1280.webp",
-        "assets/optimized/fallback/seo-1c5df352/fallback.jpg"
+        "assets/media/fallback/seo.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/seo-1c5df352/vector.svg",
+      "previewUrl": "assets/media/fallback/seo.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2897,11 +2008,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/fallback/video-poster-6c7fdeb4/vector.svg",
-        "assets/optimized/fallback/video-poster-6c7fdeb4/w1280.webp",
-        "assets/optimized/fallback/video-poster-6c7fdeb4/fallback.jpg"
+        "assets/media/fallback/video-poster.svg"
       ],
-      "previewUrl": "assets/optimized/fallback/video-poster-6c7fdeb4/vector.svg",
+      "previewUrl": "assets/media/fallback/video-poster.svg",
       "videoUrl": null,
       "meta": {}
     },
@@ -2914,7 +2023,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 346014,
-      "optimizedSize": 327988,
+      "optimizedSize": 346014,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2922,13 +2031,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w640.webp",
-        "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1280.webp",
-        "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1600.webp",
-        "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1280.avif",
-        "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/fallback.jpg"
+        "assets/media/gallery/dining/01-banquet-dining-rows.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/dining/01-banquet-dining-rows-88193559/w1600.webp",
+      "previewUrl": "assets/media/gallery/dining/01-banquet-dining-rows.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2941,7 +2046,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 224876,
-      "optimizedSize": 212116,
+      "optimizedSize": 224876,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -2949,12 +2054,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w640.webp",
-        "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.webp",
-        "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.avif",
-        "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/fallback.jpg"
+        "assets/media/gallery/dining/02-brass-vessels-banana-leaf.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/dining/02-brass-vessels-banana-leaf-56290817/w1200.webp",
+      "previewUrl": "assets/media/gallery/dining/02-brass-vessels-banana-leaf.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2967,7 +2069,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 159280,
-      "optimizedSize": 144830,
+      "optimizedSize": 159280,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -2975,13 +2077,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w640.webp",
-        "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1280.webp",
-        "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1600.webp",
-        "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1280.avif",
-        "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/fallback.jpg"
+        "assets/media/gallery/dining/03-live-dosa-beverage-bay.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/dining/03-live-dosa-beverage-bay-0bade44a/w1600.webp",
+      "previewUrl": "assets/media/gallery/dining/03-live-dosa-beverage-bay.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -2994,7 +2092,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 213812,
-      "optimizedSize": 194116,
+      "optimizedSize": 213812,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3002,12 +2100,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w640.webp",
-        "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.webp",
-        "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.avif",
-        "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/fallback.jpg"
+        "assets/media/gallery/dining/04-dessert-sweets-counter.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/dining/04-dessert-sweets-counter-518b6c67/w1200.webp",
+      "previewUrl": "assets/media/gallery/dining/04-dessert-sweets-counter.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3020,7 +2115,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 425406,
-      "optimizedSize": 415486,
+      "optimizedSize": 425406,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3028,13 +2123,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w640.webp",
-        "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1280.webp",
-        "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1600.webp",
-        "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1280.avif",
-        "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/fallback.jpg"
+        "assets/media/gallery/exterior/01-porte-cochere-arrival.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/exterior/01-porte-cochere-arrival-92640437/w1600.webp",
+      "previewUrl": "assets/media/gallery/exterior/01-porte-cochere-arrival.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3047,7 +2138,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 96102,
-      "optimizedSize": 83596,
+      "optimizedSize": 96102,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3055,13 +2146,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w640.webp",
-        "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1280.webp",
-        "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1600.webp",
-        "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1280.avif",
-        "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/fallback.jpg"
+        "assets/media/gallery/exterior/02-illuminated-night-facade.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/exterior/02-illuminated-night-facade-65ea941d/w1600.webp",
+      "previewUrl": "assets/media/gallery/exterior/02-illuminated-night-facade.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3074,7 +2161,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 142106,
-      "optimizedSize": 119568,
+      "optimizedSize": 142106,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3082,12 +2169,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w640.webp",
-        "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.webp",
-        "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.avif",
-        "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/fallback.jpg"
+        "assets/media/gallery/exterior/03-courtyard-palm-walkway.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/exterior/03-courtyard-palm-walkway-fa989182/w1200.webp",
+      "previewUrl": "assets/media/gallery/exterior/03-courtyard-palm-walkway.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3100,7 +2184,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 409062,
-      "optimizedSize": 398040,
+      "optimizedSize": 409062,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3108,12 +2192,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w640.webp",
-        "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.webp",
-        "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.avif",
-        "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/fallback.jpg"
+        "assets/media/gallery/exterior/04-teakwood-entrance-doors.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/exterior/04-teakwood-entrance-doors-cc1c2704/w1200.webp",
+      "previewUrl": "assets/media/gallery/exterior/04-teakwood-entrance-doors.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3126,7 +2207,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 537984,
-      "optimizedSize": 523084,
+      "optimizedSize": 537984,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3134,13 +2215,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w640.webp",
-        "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1280.webp",
-        "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1600.webp",
-        "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1280.avif",
-        "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/fallback.jpg"
+        "assets/media/gallery/exterior/05-landscaped-driveway.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/exterior/05-landscaped-driveway-ecffef9e/w1600.webp",
+      "previewUrl": "assets/media/gallery/exterior/05-landscaped-driveway.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3153,7 +2230,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 406552,
-      "optimizedSize": 394052,
+      "optimizedSize": 406552,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3161,13 +2238,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w640.webp",
-        "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1280.webp",
-        "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1600.webp",
-        "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1280.avif",
-        "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/fallback.jpg"
+        "assets/media/gallery/hall/01-colonnade-perspective.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/hall/01-colonnade-perspective-03c9839d/w1600.webp",
+      "previewUrl": "assets/media/gallery/hall/01-colonnade-perspective.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3180,7 +2253,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 525550,
-      "optimizedSize": 512366,
+      "optimizedSize": 525550,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3188,12 +2261,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w640.webp",
-        "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.webp",
-        "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.avif",
-        "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/fallback.jpg"
+        "assets/media/gallery/hall/02-chandeliers-coffered-ceiling.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/hall/02-chandeliers-coffered-ceiling-9a8f7264/w1200.webp",
+      "previewUrl": "assets/media/gallery/hall/02-chandeliers-coffered-ceiling.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3206,7 +2276,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 539728,
-      "optimizedSize": 524332,
+      "optimizedSize": 539728,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3214,13 +2284,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w640.webp",
-        "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1280.webp",
-        "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1600.webp",
-        "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1280.avif",
-        "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/fallback.jpg"
+        "assets/media/gallery/hall/03-sunlit-balcony-overview.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/hall/03-sunlit-balcony-overview-d7a66025/w1600.webp",
+      "previewUrl": "assets/media/gallery/hall/03-sunlit-balcony-overview.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3233,7 +2299,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 405212,
-      "optimizedSize": 396420,
+      "optimizedSize": 405212,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3241,12 +2307,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w640.webp",
-        "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.webp",
-        "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.avif",
-        "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/fallback.jpg"
+        "assets/media/gallery/hall/04-marble-aisle-symmetry.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/hall/04-marble-aisle-symmetry-bd195e0a/w1200.webp",
+      "previewUrl": "assets/media/gallery/hall/04-marble-aisle-symmetry.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3259,7 +2322,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 251420,
-      "optimizedSize": 234888,
+      "optimizedSize": 251420,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3267,13 +2330,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w640.webp",
-        "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1280.webp",
-        "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1600.webp",
-        "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1280.avif",
-        "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/fallback.jpg"
+        "assets/media/gallery/hall/05-evening-hall-lighting.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/hall/05-evening-hall-lighting-5f639add/w1600.webp",
+      "previewUrl": "assets/media/gallery/hall/05-evening-hall-lighting.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3286,7 +2345,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 348096,
-      "optimizedSize": 333370,
+      "optimizedSize": 348096,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3294,13 +2353,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w640.webp",
-        "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1280.webp",
-        "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1600.webp",
-        "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1280.avif",
-        "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/fallback.jpg"
+        "assets/media/gallery/mandapa/01-carved-teak-mandapa.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/mandapa/01-carved-teak-mandapa-58de2532/w1600.webp",
+      "previewUrl": "assets/media/gallery/mandapa/01-carved-teak-mandapa.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3313,7 +2368,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 285144,
-      "optimizedSize": 272434,
+      "optimizedSize": 285144,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3321,12 +2376,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w640.webp",
-        "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.webp",
-        "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.avif",
-        "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/fallback.jpg"
+        "assets/media/gallery/mandapa/02-brass-lamps-garland-pillars.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/mandapa/02-brass-lamps-garland-pillars-cdf13d24/w1200.webp",
+      "previewUrl": "assets/media/gallery/mandapa/02-brass-lamps-garland-pillars.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3339,7 +2391,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 234592,
-      "optimizedSize": 224430,
+      "optimizedSize": 234592,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3347,13 +2399,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w640.webp",
-        "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1280.webp",
-        "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1600.webp",
-        "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1280.avif",
-        "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/fallback.jpg"
+        "assets/media/gallery/mandapa/03-warm-lit-evening-mandapa.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/mandapa/03-warm-lit-evening-mandapa-bc495090/w1600.webp",
+      "previewUrl": "assets/media/gallery/mandapa/03-warm-lit-evening-mandapa.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3366,7 +2414,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 185288,
-      "optimizedSize": 174304,
+      "optimizedSize": 185288,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3374,12 +2422,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w640.webp",
-        "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.webp",
-        "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.avif",
-        "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/fallback.jpg"
+        "assets/media/gallery/mandapa/04-floral-torana-closeup.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/mandapa/04-floral-torana-closeup-0a066b95/w1200.webp",
+      "previewUrl": "assets/media/gallery/mandapa/04-floral-torana-closeup.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3392,7 +2437,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 376156,
-      "optimizedSize": 360266,
+      "optimizedSize": 376156,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3400,13 +2445,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w640.webp",
-        "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1280.webp",
-        "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1600.webp",
-        "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1280.avif",
-        "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/fallback.jpg"
+        "assets/media/gallery/receptions/01-evening-chandelier-reception.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/receptions/01-evening-chandelier-reception-a42da82a/w1600.webp",
+      "previewUrl": "assets/media/gallery/receptions/01-evening-chandelier-reception.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3419,7 +2460,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 276720,
-      "optimizedSize": 260104,
+      "optimizedSize": 276720,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3427,12 +2468,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w640.webp",
-        "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.webp",
-        "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.avif",
-        "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/fallback.jpg"
+        "assets/media/gallery/receptions/02-grand-stage-floral-backdrop.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/receptions/02-grand-stage-floral-backdrop-768359cf/w1200.webp",
+      "previewUrl": "assets/media/gallery/receptions/02-grand-stage-floral-backdrop.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3445,7 +2483,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 314272,
-      "optimizedSize": 294990,
+      "optimizedSize": 314272,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3453,13 +2491,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w640.webp",
-        "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1280.webp",
-        "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1600.webp",
-        "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1280.avif",
-        "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/fallback.jpg"
+        "assets/media/gallery/receptions/03-candlelit-banquet-tables.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/receptions/03-candlelit-banquet-tables-49e55fd7/w1600.webp",
+      "previewUrl": "assets/media/gallery/receptions/03-candlelit-banquet-tables.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3472,7 +2506,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 180844,
-      "optimizedSize": 170510,
+      "optimizedSize": 180844,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3480,13 +2514,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w640.webp",
-        "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1280.webp",
-        "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1600.webp",
-        "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1280.avif",
-        "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/fallback.jpg"
+        "assets/media/gallery/receptions/04-golden-evening-stage.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/receptions/04-golden-evening-stage-7bcb88eb/w1600.webp",
+      "previewUrl": "assets/media/gallery/receptions/04-golden-evening-stage.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3499,7 +2529,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 136564,
-      "optimizedSize": 119054,
+      "optimizedSize": 136564,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3507,12 +2537,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w640.webp",
-        "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.webp",
-        "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.avif",
-        "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/fallback.jpg"
+        "assets/media/gallery/receptions/05-family-seating-evening.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/receptions/05-family-seating-evening-84d57299/w1200.webp",
+      "previewUrl": "assets/media/gallery/receptions/05-family-seating-evening.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3525,7 +2552,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 101186,
-      "optimizedSize": 93842,
+      "optimizedSize": 101186,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3533,12 +2560,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w640.webp",
-        "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.webp",
-        "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.avif",
-        "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/fallback.jpg"
+        "assets/media/gallery/rooms/01-bridal-vanity-mirror.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/rooms/01-bridal-vanity-mirror-9cf8c71c/w1200.webp",
+      "previewUrl": "assets/media/gallery/rooms/01-bridal-vanity-mirror.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3551,7 +2575,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 174668,
-      "optimizedSize": 162746,
+      "optimizedSize": 174668,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3559,13 +2583,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w640.webp",
-        "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1280.webp",
-        "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1600.webp",
-        "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1280.avif",
-        "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/fallback.jpg"
+        "assets/media/gallery/rooms/02-royal-guest-suite.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/rooms/02-royal-guest-suite-87420cf2/w1600.webp",
+      "previewUrl": "assets/media/gallery/rooms/02-royal-guest-suite.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3578,7 +2598,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 261206,
-      "optimizedSize": 240900,
+      "optimizedSize": 261206,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3586,13 +2606,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w640.webp",
-        "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1280.webp",
-        "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1600.webp",
-        "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1280.avif",
-        "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/fallback.jpg"
+        "assets/media/gallery/rooms/03-groom-waiting-lounge.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/rooms/03-groom-waiting-lounge-96d48736/w1600.webp",
+      "previewUrl": "assets/media/gallery/rooms/03-groom-waiting-lounge.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3605,7 +2621,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 103302,
-      "optimizedSize": 91748,
+      "optimizedSize": 103302,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3613,12 +2629,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w640.webp",
-        "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.webp",
-        "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.avif",
-        "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/fallback.jpg"
+        "assets/media/gallery/rooms/04-family-dressing-parlor.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/rooms/04-family-dressing-parlor-dff2c6c7/w1200.webp",
+      "previewUrl": "assets/media/gallery/rooms/04-family-dressing-parlor.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3631,7 +2644,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 372238,
-      "optimizedSize": 360160,
+      "optimizedSize": 372238,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3639,13 +2652,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w640.webp",
-        "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1280.webp",
-        "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1600.webp",
-        "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1280.avif",
-        "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/fallback.jpg"
+        "assets/media/gallery/weddings/01-traditional-muhurtham-mandapa.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/weddings/01-traditional-muhurtham-mandapa-6602acd8/w1600.webp",
+      "previewUrl": "assets/media/gallery/weddings/01-traditional-muhurtham-mandapa.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3658,7 +2667,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 325468,
-      "optimizedSize": 314034,
+      "optimizedSize": 325468,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3666,12 +2675,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w640.webp",
-        "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.webp",
-        "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.avif",
-        "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/fallback.jpg"
+        "assets/media/gallery/weddings/02-sacred-homa-floral-arch.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/weddings/02-sacred-homa-floral-arch-7c77b393/w1200.webp",
+      "previewUrl": "assets/media/gallery/weddings/02-sacred-homa-floral-arch.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3684,7 +2690,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 147922,
-      "optimizedSize": 137108,
+      "optimizedSize": 147922,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3692,13 +2698,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w640.webp",
-        "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1280.webp",
-        "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1600.webp",
-        "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1280.avif",
-        "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/fallback.jpg"
+        "assets/media/gallery/weddings/03-ivory-jasmine-aisle.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/weddings/03-ivory-jasmine-aisle-75ec37f7/w1600.webp",
+      "previewUrl": "assets/media/gallery/weddings/03-ivory-jasmine-aisle.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3711,7 +2713,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 258516,
-      "optimizedSize": 241688,
+      "optimizedSize": 258516,
       "width": 1200,
       "height": 1500,
       "duration": 0,
@@ -3719,12 +2721,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w640.webp",
-        "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.webp",
-        "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.avif",
-        "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/fallback.jpg"
+        "assets/media/gallery/weddings/04-kalasha-brass-ceremony.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/weddings/04-kalasha-brass-ceremony-db796a26/w1200.webp",
+      "previewUrl": "assets/media/gallery/weddings/04-kalasha-brass-ceremony.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3737,7 +2736,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 193752,
-      "optimizedSize": 182476,
+      "optimizedSize": 193752,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3745,13 +2744,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w640.webp",
-        "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1280.webp",
-        "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1600.webp",
-        "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1280.avif",
-        "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/fallback.jpg"
+        "assets/media/gallery/weddings/05-morning-sunlit-weddings.webp"
       ],
-      "previewUrl": "assets/optimized/gallery/weddings/05-morning-sunlit-weddings-88e44648/w1600.webp",
+      "previewUrl": "assets/media/gallery/weddings/05-morning-sunlit-weddings.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3764,7 +2759,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 248578,
-      "optimizedSize": 205648,
+      "optimizedSize": 248578,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3772,13 +2767,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hall/after/01-night-hall-d8bb65b8/w640.webp",
-        "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1280.webp",
-        "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp",
-        "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1280.avif",
-        "assets/optimized/hall/after/01-night-hall-d8bb65b8/fallback.jpg"
+        "assets/media/hall/after/01-night-hall.webp"
       ],
-      "previewUrl": "assets/optimized/hall/after/01-night-hall-d8bb65b8/w1600.webp",
+      "previewUrl": "assets/media/hall/after/01-night-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3791,7 +2782,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 235888,
-      "optimizedSize": 196968,
+      "optimizedSize": 235888,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3799,13 +2790,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hall/before/01-day-hall-7aee75c1/w640.webp",
-        "assets/optimized/hall/before/01-day-hall-7aee75c1/w1280.webp",
-        "assets/optimized/hall/before/01-day-hall-7aee75c1/w1600.webp",
-        "assets/optimized/hall/before/01-day-hall-7aee75c1/w1280.avif",
-        "assets/optimized/hall/before/01-day-hall-7aee75c1/fallback.jpg"
+        "assets/media/hall/before/01-day-hall.webp"
       ],
-      "previewUrl": "assets/optimized/hall/before/01-day-hall-7aee75c1/w1600.webp",
+      "previewUrl": "assets/media/hall/before/01-day-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3818,7 +2805,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 283864,
-      "optimizedSize": 232614,
+      "optimizedSize": 283864,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3826,13 +2813,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hall/main/01-main-hall-612bdadc/w640.webp",
-        "assets/optimized/hall/main/01-main-hall-612bdadc/w1280.webp",
-        "assets/optimized/hall/main/01-main-hall-612bdadc/w1600.webp",
-        "assets/optimized/hall/main/01-main-hall-612bdadc/w1280.avif",
-        "assets/optimized/hall/main/01-main-hall-612bdadc/fallback.jpg"
+        "assets/media/hall/main/01-main-hall.webp"
       ],
-      "previewUrl": "assets/optimized/hall/main/01-main-hall-612bdadc/w1600.webp",
+      "previewUrl": "assets/media/hall/main/01-main-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3844,8 +2827,8 @@
       "kind": "image",
       "format": "webp",
       "ext": "webp",
-      "size": 282178,
-      "optimizedSize": 232160,
+      "size": 421694,
+      "optimizedSize": 421694,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3853,13 +2836,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hall/main/02-lagna-setup-48557127/w640.webp",
-        "assets/optimized/hall/main/02-lagna-setup-48557127/w1280.webp",
-        "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp",
-        "assets/optimized/hall/main/02-lagna-setup-48557127/w1280.avif",
-        "assets/optimized/hall/main/02-lagna-setup-48557127/fallback.jpg"
+        "assets/media/hall/main/02-lagna-setup.webp"
       ],
-      "previewUrl": "assets/optimized/hall/main/02-lagna-setup-48557127/w1600.webp",
+      "previewUrl": "assets/media/hall/main/02-lagna-setup.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3872,7 +2851,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 328822,
-      "optimizedSize": 316980,
+      "optimizedSize": 328822,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -3880,13 +2859,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hall/main/03-reception-setup-94821890/w640.webp",
-        "assets/optimized/hall/main/03-reception-setup-94821890/w1280.webp",
-        "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp",
-        "assets/optimized/hall/main/03-reception-setup-94821890/w1280.avif",
-        "assets/optimized/hall/main/03-reception-setup-94821890/fallback.jpg"
+        "assets/media/hall/main/03-reception-setup.webp"
       ],
-      "previewUrl": "assets/optimized/hall/main/03-reception-setup-94821890/w1600.webp",
+      "previewUrl": "assets/media/hall/main/03-reception-setup.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3899,7 +2874,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 303188,
-      "optimizedSize": 249028,
+      "optimizedSize": 303188,
       "width": 1920,
       "height": 1080,
       "duration": 0,
@@ -3907,13 +2882,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hero/01-grand-hall-88900ca0/w640.webp",
-        "assets/optimized/hero/01-grand-hall-88900ca0/w1280.webp",
-        "assets/optimized/hero/01-grand-hall-88900ca0/w1920.webp",
-        "assets/optimized/hero/01-grand-hall-88900ca0/w1280.avif",
-        "assets/optimized/hero/01-grand-hall-88900ca0/fallback.jpg"
+        "assets/media/hero/01-grand-hall.webp"
       ],
-      "previewUrl": "assets/optimized/hero/01-grand-hall-88900ca0/w1920.webp",
+      "previewUrl": "assets/media/hero/01-grand-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3926,7 +2897,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 323762,
-      "optimizedSize": 261734,
+      "optimizedSize": 323762,
       "width": 1920,
       "height": 1080,
       "duration": 0,
@@ -3934,13 +2905,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w640.webp",
-        "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1280.webp",
-        "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1920.webp",
-        "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1280.avif",
-        "assets/optimized/hero/02-royal-mandapa-a0aeb59c/fallback.jpg"
+        "assets/media/hero/02-royal-mandapa.webp"
       ],
-      "previewUrl": "assets/optimized/hero/02-royal-mandapa-a0aeb59c/w1920.webp",
+      "previewUrl": "assets/media/hero/02-royal-mandapa.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3953,7 +2920,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 176082,
-      "optimizedSize": 168268,
+      "optimizedSize": 176082,
       "width": 1920,
       "height": 1080,
       "duration": 0,
@@ -3961,13 +2928,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hero/03-evening-reception-f12180db/w640.webp",
-        "assets/optimized/hero/03-evening-reception-f12180db/w1280.webp",
-        "assets/optimized/hero/03-evening-reception-f12180db/w1920.webp",
-        "assets/optimized/hero/03-evening-reception-f12180db/w1280.avif",
-        "assets/optimized/hero/03-evening-reception-f12180db/fallback.jpg"
+        "assets/media/hero/03-evening-reception.webp"
       ],
-      "previewUrl": "assets/optimized/hero/03-evening-reception-f12180db/w1920.webp",
+      "previewUrl": "assets/media/hero/03-evening-reception.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -3980,7 +2943,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 356010,
-      "optimizedSize": 298256,
+      "optimizedSize": 356010,
       "width": 1920,
       "height": 1080,
       "duration": 0,
@@ -3988,13 +2951,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/hero/04-venue-exterior-10e4f575/w640.webp",
-        "assets/optimized/hero/04-venue-exterior-10e4f575/w1280.webp",
-        "assets/optimized/hero/04-venue-exterior-10e4f575/w1920.webp",
-        "assets/optimized/hero/04-venue-exterior-10e4f575/w1280.avif",
-        "assets/optimized/hero/04-venue-exterior-10e4f575/fallback.jpg"
+        "assets/media/hero/04-venue-exterior.webp"
       ],
-      "previewUrl": "assets/optimized/hero/04-venue-exterior-10e4f575/w1920.webp",
+      "previewUrl": "assets/media/hero/04-venue-exterior.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4007,7 +2966,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 282418,
-      "optimizedSize": 236374,
+      "optimizedSize": 282418,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4015,13 +2974,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/home-cards/01-hall-6f455e71/w640.webp",
-        "assets/optimized/home-cards/01-hall-6f455e71/w1280.webp",
-        "assets/optimized/home-cards/01-hall-6f455e71/w1600.webp",
-        "assets/optimized/home-cards/01-hall-6f455e71/w1280.avif",
-        "assets/optimized/home-cards/01-hall-6f455e71/fallback.jpg"
+        "assets/media/home-cards/01-hall.webp"
       ],
-      "previewUrl": "assets/optimized/home-cards/01-hall-6f455e71/w1600.webp",
+      "previewUrl": "assets/media/home-cards/01-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4034,7 +2989,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 161968,
-      "optimizedSize": 141858,
+      "optimizedSize": 161968,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4042,13 +2997,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/home-cards/02-dining-9df44435/w640.webp",
-        "assets/optimized/home-cards/02-dining-9df44435/w1280.webp",
-        "assets/optimized/home-cards/02-dining-9df44435/w1600.webp",
-        "assets/optimized/home-cards/02-dining-9df44435/w1280.avif",
-        "assets/optimized/home-cards/02-dining-9df44435/fallback.jpg"
+        "assets/media/home-cards/02-dining.webp"
       ],
-      "previewUrl": "assets/optimized/home-cards/02-dining-9df44435/w1600.webp",
+      "previewUrl": "assets/media/home-cards/02-dining.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4061,7 +3012,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 217162,
-      "optimizedSize": 196052,
+      "optimizedSize": 217162,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4069,13 +3020,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/home-cards/03-accommodation-e0000699/w640.webp",
-        "assets/optimized/home-cards/03-accommodation-e0000699/w1280.webp",
-        "assets/optimized/home-cards/03-accommodation-e0000699/w1600.webp",
-        "assets/optimized/home-cards/03-accommodation-e0000699/w1280.avif",
-        "assets/optimized/home-cards/03-accommodation-e0000699/fallback.jpg"
+        "assets/media/home-cards/03-accommodation.webp"
       ],
-      "previewUrl": "assets/optimized/home-cards/03-accommodation-e0000699/w1600.webp",
+      "previewUrl": "assets/media/home-cards/03-accommodation.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4088,7 +3035,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 130804,
-      "optimizedSize": 122788,
+      "optimizedSize": 130804,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4096,13 +3043,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w640.webp",
-        "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1280.webp",
-        "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1600.webp",
-        "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1280.avif",
-        "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/fallback.jpg"
+        "assets/media/home-cards/04-wedding-gallery.webp"
       ],
-      "previewUrl": "assets/optimized/home-cards/04-wedding-gallery-3cfe86af/w1600.webp",
+      "previewUrl": "assets/media/home-cards/04-wedding-gallery.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4115,7 +3058,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 308748,
-      "optimizedSize": 292492,
+      "optimizedSize": 308748,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4123,13 +3066,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/home-cards/05-entrance-ea02c2aa/w640.webp",
-        "assets/optimized/home-cards/05-entrance-ea02c2aa/w1280.webp",
-        "assets/optimized/home-cards/05-entrance-ea02c2aa/w1600.webp",
-        "assets/optimized/home-cards/05-entrance-ea02c2aa/w1280.avif",
-        "assets/optimized/home-cards/05-entrance-ea02c2aa/fallback.jpg"
+        "assets/media/home-cards/05-entrance.webp"
       ],
-      "previewUrl": "assets/optimized/home-cards/05-entrance-ea02c2aa/w1600.webp",
+      "previewUrl": "assets/media/home-cards/05-entrance.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4142,7 +3081,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 355070,
-      "optimizedSize": 304234,
+      "optimizedSize": 355070,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4150,13 +3089,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w640.webp",
-        "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1280.webp",
-        "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1600.webp",
-        "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1280.avif",
-        "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/fallback.jpg"
+        "assets/media/offers/offer-01/01-royal-lagna.webp"
       ],
-      "previewUrl": "assets/optimized/offers/offer-01/01-royal-lagna-a8df40b9/w1600.webp",
+      "previewUrl": "assets/media/offers/offer-01/01-royal-lagna.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4169,7 +3104,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 406700,
-      "optimizedSize": 353170,
+      "optimizedSize": 406700,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4177,13 +3112,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w640.webp",
-        "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1280.webp",
-        "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1600.webp",
-        "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1280.avif",
-        "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/fallback.jpg"
+        "assets/media/offers/offer-02/01-grand-reception.webp"
       ],
-      "previewUrl": "assets/optimized/offers/offer-02/01-grand-reception-6b7fcd2a/w1600.webp",
+      "previewUrl": "assets/media/offers/offer-02/01-grand-reception.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4196,7 +3127,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 121290,
-      "optimizedSize": 114650,
+      "optimizedSize": 121290,
       "width": 1600,
       "height": 1200,
       "duration": 0,
@@ -4204,13 +3135,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w640.webp",
-        "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1280.webp",
-        "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1600.webp",
-        "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1280.avif",
-        "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/fallback.jpg"
+        "assets/media/offers/offer-03/01-weekday-muhurtham.webp"
       ],
-      "previewUrl": "assets/optimized/offers/offer-03/01-weekday-muhurtham-eb2880a8/w1600.webp",
+      "previewUrl": "assets/media/offers/offer-03/01-weekday-muhurtham.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4223,7 +3150,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 125096,
-      "optimizedSize": 118356,
+      "optimizedSize": 125096,
       "width": 1600,
       "height": 900,
       "duration": 0,
@@ -4231,13 +3158,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w640.webp",
-        "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1280.webp",
-        "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1600.webp",
-        "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1280.avif",
-        "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/fallback.jpg"
+        "assets/media/presenter/en/01-presenter-en-preview.webp"
       ],
-      "previewUrl": "assets/optimized/presenter/en/01-presenter-en-preview-7a27d857/w1600.webp",
+      "previewUrl": "assets/media/presenter/en/01-presenter-en-preview.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4250,7 +3173,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 378078,
-      "optimizedSize": 366240,
+      "optimizedSize": 378078,
       "width": 1600,
       "height": 900,
       "duration": 0,
@@ -4258,13 +3181,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w640.webp",
-        "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1280.webp",
-        "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1600.webp",
-        "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1280.avif",
-        "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/fallback.jpg"
+        "assets/media/presenter/kn/01-presenter-kn-preview.webp"
       ],
-      "previewUrl": "assets/optimized/presenter/kn/01-presenter-kn-preview-fd79afd7/w1600.webp",
+      "previewUrl": "assets/media/presenter/kn/01-presenter-kn-preview.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4277,7 +3196,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 90378,
-      "optimizedSize": 87288,
+      "optimizedSize": 90378,
       "width": 1200,
       "height": 630,
       "duration": 0,
@@ -4285,12 +3204,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/seo/01-og-showcase-afb4379e/w640.webp",
-        "assets/optimized/seo/01-og-showcase-afb4379e/w1200.webp",
-        "assets/optimized/seo/01-og-showcase-afb4379e/w1200.avif",
-        "assets/optimized/seo/01-og-showcase-afb4379e/fallback.jpg"
+        "assets/media/seo/01-og-showcase.webp"
       ],
-      "previewUrl": "assets/optimized/seo/01-og-showcase-afb4379e/w1200.webp",
+      "previewUrl": "assets/media/seo/01-og-showcase.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4303,7 +3219,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 219884,
-      "optimizedSize": 211738,
+      "optimizedSize": 219884,
       "width": 1280,
       "height": 720,
       "duration": 0,
@@ -4311,12 +3227,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/w640.webp",
-        "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/w1280.webp",
-        "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/w1280.avif",
-        "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/fallback.jpg"
+        "assets/media/virtual-tour/thumbnails/01-entrance-welcome-porch.webp"
       ],
-      "previewUrl": "assets/optimized/virtual-tour/thumbnails/01-entrance-welcome-porch-948b8998/w1280.webp",
+      "previewUrl": "assets/media/virtual-tour/thumbnails/01-entrance-welcome-porch.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4329,7 +3242,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 265828,
-      "optimizedSize": 263054,
+      "optimizedSize": 265828,
       "width": 1280,
       "height": 720,
       "duration": 0,
@@ -4337,12 +3250,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/w640.webp",
-        "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/w1280.webp",
-        "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/w1280.avif",
-        "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/fallback.jpg"
+        "assets/media/virtual-tour/thumbnails/02-celebration-hall.webp"
       ],
-      "previewUrl": "assets/optimized/virtual-tour/thumbnails/02-celebration-hall-ec5632ce/w1280.webp",
+      "previewUrl": "assets/media/virtual-tour/thumbnails/02-celebration-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4355,7 +3265,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 144640,
-      "optimizedSize": 136800,
+      "optimizedSize": 144640,
       "width": 1280,
       "height": 720,
       "duration": 0,
@@ -4363,12 +3273,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/w640.webp",
-        "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/w1280.webp",
-        "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/w1280.avif",
-        "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/fallback.jpg"
+        "assets/media/virtual-tour/thumbnails/03-dining-hall.webp"
       ],
-      "previewUrl": "assets/optimized/virtual-tour/thumbnails/03-dining-hall-6233c4b0/w1280.webp",
+      "previewUrl": "assets/media/virtual-tour/thumbnails/03-dining-hall.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4381,7 +3288,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 140644,
-      "optimizedSize": 132154,
+      "optimizedSize": 140644,
       "width": 1280,
       "height": 720,
       "duration": 0,
@@ -4389,12 +3296,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/w640.webp",
-        "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/w1280.webp",
-        "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/w1280.avif",
-        "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/fallback.jpg"
+        "assets/media/virtual-tour/thumbnails/04-guest-rooms.webp"
       ],
-      "previewUrl": "assets/optimized/virtual-tour/thumbnails/04-guest-rooms-8aceac26/w1280.webp",
+      "previewUrl": "assets/media/virtual-tour/thumbnails/04-guest-rooms.webp",
       "videoUrl": null,
       "meta": {}
     },
@@ -4407,7 +3311,7 @@
       "format": "webp",
       "ext": "webp",
       "size": 99810,
-      "optimizedSize": 93918,
+      "optimizedSize": 99810,
       "width": 1280,
       "height": 720,
       "duration": 0,
@@ -4415,12 +3319,9 @@
       "error": null,
       "encoder": null,
       "outputs": [
-        "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/w640.webp",
-        "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/w1280.webp",
-        "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/w1280.avif",
-        "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/fallback.jpg"
+        "assets/media/virtual-tour/thumbnails/05-parking-arrival.webp"
       ],
-      "previewUrl": "assets/optimized/virtual-tour/thumbnails/05-parking-arrival-2b2ace37/w1280.webp",
+      "previewUrl": "assets/media/virtual-tour/thumbnails/05-parking-arrival.webp",
       "videoUrl": null,
       "meta": {}
     }

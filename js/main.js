@@ -72,11 +72,12 @@
 
   function getFallbackUrl(key = 'default') {
     const fbs = MANIFEST.fallbacks || {};
-    const entry = fbs[key] || fbs.default;
+    const slug = key === 'hallDay' ? 'hall-day' : key === 'hallNight' ? 'hall-night' : key === 'videoPoster' ? 'video-poster' : key;
+    const entry = fbs[slug] || fbs[key] || fbs.default;
     if (entry && (entry.src || entry.fallbackSrc)) {
       return resolveMediaUrl(entry.src || entry.fallbackSrc);
     }
-    return `assets/media/fallback/${key === 'hallDay' ? 'hall-day' : key === 'hallNight' ? 'hall-night' : key === 'videoPoster' ? 'video-poster' : 'default'}.svg`;
+    return `assets/media/fallback/${slug || 'default'}.svg`;
   }
 
   function formatDuration(sec) {
@@ -86,9 +87,16 @@
     return `${m}:${String(s).padStart(2, '0')}`;
   }
 
+  function getPrimaryImageSrc(item, fallbackKey = 'default') {
+    if (item && item.relPath && !item.isFallback && item.type !== 'video') {
+      return `assets/media/${String(item.relPath).replace(/\\/g, '/')}`;
+    }
+    return item?.src || item?.img || item?.fallbackSrc || getFallbackUrl(fallbackKey);
+  }
+
   function buildMediaPictureHtml(item, { alt = '', className = '', extraAttrs = '', fallbackKey = 'default', sizes = '(max-width: 768px) 100vw, 50vw', eager = false } = {}) {
     const resolvedAlt = alt || item?.alt || item?.title || 'Golden Time Celebrations';
-    const primary = resolveMediaUrl(item?.src || item?.img || item?.fallbackSrc || getFallbackUrl(fallbackKey));
+    const primary = resolveMediaUrl(getPrimaryImageSrc(item, fallbackKey));
     const fallback = resolveMediaUrl(item?.fallbackSrc || primary);
     const loadingAttr = eager ? 'fetchpriority="high"' : 'loading="lazy"';
     const clsAttr = className ? `class="${escHtml(className)}"` : '';
@@ -127,17 +135,24 @@
     // Branding: Favicon & optional Logo
     const favLink = document.getElementById('site-favicon');
     const favItem = MANIFEST.branding && MANIFEST.branding.favicon;
-    if (favLink && favItem && favItem.src) {
-      favLink.href = resolveMediaUrl(favItem.src);
-      favLink.type = favItem.format === 'svg' ? 'image/svg+xml' : 'image/png';
+    if (favLink && favItem && (favItem.src || favItem.relPath)) {
+      const favSrc = resolveMediaUrl(getPrimaryImageSrc(favItem, 'default'));
+      favLink.href = favSrc;
+      favLink.type = favSrc.endsWith('.svg') || favItem.format === 'svg'
+        ? 'image/svg+xml'
+        : favSrc.endsWith('.webp')
+          ? 'image/webp'
+          : 'image/png';
     }
 
     const monogramEl = document.getElementById('brand-monogram');
     const logoItem = MANIFEST.branding && MANIFEST.branding.logo;
     if (monogramEl) {
-      if (logoItem && logoItem.src) {
-        monogramEl.innerHTML = `<img class="brand-logo-img" src="${escHtml(resolveMediaUrl(logoItem.src))}" alt="Golden Time Celebrations Logo" data-fallback-key="default" />`;
+      if (logoItem && (logoItem.src || logoItem.relPath)) {
+        monogramEl.classList.add('has-logo');
+        monogramEl.innerHTML = `<img class="brand-logo-img" src="${escHtml(resolveMediaUrl(getPrimaryImageSrc(logoItem, 'default')))}" alt="Golden Time Celebrations Logo" data-fallback-key="default" />`;
       } else {
+        monogramEl.classList.remove('has-logo');
         monogramEl.textContent = 'GTC';
       }
     }
@@ -179,8 +194,8 @@
         item = list[currentDiningIndex % Math.max(1, list.length)] || item;
       }
 
-      if (item && (item.src || item.poster || item.fallbackSrc)) {
-        const nextSrc = resolveMediaUrl(item.type === 'video' ? (item.poster || getFallbackUrl('videoPoster')) : item.src);
+      if (item && (item.src || item.relPath || item.poster || item.fallbackSrc)) {
+        const nextSrc = resolveMediaUrl(item.type === 'video' ? (item.poster || getFallbackUrl('videoPoster')) : getPrimaryImageSrc(item, fbKey));
         imgEl.src = nextSrc;
         if (item.alt && !imgEl.dataset.keepStaticAlt) imgEl.alt = item.alt;
       } else {
@@ -852,7 +867,7 @@
         else vid.addEventListener('loadedmetadata', seekAndPlay, { once: true });
       }
     } else {
-      const imgUrl = resolveMediaUrl(ch.img || getFallbackUrl('hallDay'));
+      const imgUrl = resolveMediaUrl(getPrimaryImageSrc(ch, 'hallDay'));
       mount.innerHTML = `
         <div class="media-frame">
           <img src="${escHtml(imgUrl)}" alt="${escHtml(ch.alt || ch.title)}" loading="lazy" data-fallback-key="hallDay" />
@@ -1138,7 +1153,7 @@
     } else if (imgEl) {
       imgEl.dataset.fbApplied = '';
       imgEl.dataset.fallbackKey = 'gallery';
-      imgEl.src = resolveMediaUrl(item.src || item.fallbackSrc || getFallbackUrl('gallery'));
+      imgEl.src = resolveMediaUrl(getPrimaryImageSrc(item, 'gallery'));
       imgEl.alt = item.alt || item.title || 'Golden Time Celebrations';
       imgEl.hidden = false;
     }
