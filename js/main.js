@@ -1422,34 +1422,90 @@
   }
 
   /* -------------------------------------------------------------------
-     MINIMAL 1.3s BRAND INTRO
+     BRAND VIDEO INTRO (Desktop Window & Mobile Phone)
      ------------------------------------------------------------------- */
+  const INTRO_STORAGE_KEY = 'gtc_video_intro_v1';
+
+  function getIntroVideoSrc() {
+    const isPhoneView = window.matchMedia && window.matchMedia('(max-width: 767px), (orientation: portrait)').matches;
+    const intro = MANIFEST.intro || {};
+    const fallbackWin = 'assets/media/intro/Golden_logo_reveal_animation_window.mp4';
+    const fallbackPhone = 'assets/media/intro/Golden_logo_reveal_animation_phone.mp4';
+    const raw = isPhoneView
+      ? (intro.phone?.src || intro.phone?.videoSrc || fallbackPhone)
+      : (intro.window?.src || intro.window?.videoSrc || fallbackWin);
+    return resolveMediaUrl(raw);
+  }
+
+  function startIntroPlayback() {
+    const el = document.getElementById('brand-intro');
+    const vid = document.getElementById('intro-video');
+    if (!el) return;
+
+    el.classList.remove('is-leaving');
+    el.classList.add('is-visible');
+    clearTimeout(introTimer);
+
+    if (!vid) {
+      introTimer = setTimeout(dismissIntro, 5200);
+      return;
+    }
+
+    const src = getIntroVideoSrc();
+    if (vid.dataset.src !== src) {
+      vid.dataset.src = src;
+      vid.src = src;
+    }
+    vid.muted = true;
+    vid.playsInline = true;
+    try { vid.currentTime = 0; } catch {}
+
+    vid.onended = () => dismissIntro();
+    vid.onerror = () => dismissIntro();
+    vid.onplaying = () => {
+      clearTimeout(introTimer);
+      introTimer = setTimeout(dismissIntro, 6500);
+    };
+
+    // Safety fallback if autoplay stalls or fails to start
+    introTimer = setTimeout(dismissIntro, 9000);
+
+    const playPromise = vid.play();
+    if (playPromise && typeof playPromise.catch === 'function') {
+      playPromise.catch(() => {
+        clearTimeout(introTimer);
+        introTimer = setTimeout(dismissIntro, 800);
+      });
+    }
+  }
+
   function initIntro() {
     let seen = false;
-    try { seen = sessionStorage.getItem('gtc_modern_intro_v1') === '1'; } catch (e) {}
+    try { seen = sessionStorage.getItem(INTRO_STORAGE_KEY) === '1'; } catch (e) {}
     const reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!seen && !reduced) {
-      document.getElementById('brand-intro')?.classList.add('is-visible');
-      introTimer = setTimeout(dismissIntro, 1300);
+      startIntroPlayback();
     }
   }
 
   function dismissIntro() {
     clearTimeout(introTimer);
     const el = document.getElementById('brand-intro');
+    const vid = document.getElementById('intro-video');
+    if (vid) {
+      vid.onended = null;
+      vid.onerror = null;
+      vid.onplaying = null;
+      try { vid.pause(); } catch {}
+    }
     if (!el) return;
     el.classList.add('is-leaving');
     setTimeout(() => el.classList.remove('is-visible', 'is-leaving'), 550);
-    try { sessionStorage.setItem('gtc_modern_intro_v1', '1'); } catch (e) {}
+    try { sessionStorage.setItem(INTRO_STORAGE_KEY, '1'); } catch (e) {}
   }
 
   function replayIntro() {
-    const el = document.getElementById('brand-intro');
-    if (!el) return;
-    el.classList.remove('is-leaving');
-    el.classList.add('is-visible');
-    clearTimeout(introTimer);
-    introTimer = setTimeout(dismissIntro, 1300);
+    startIntroPlayback();
   }
 
   /* -------------------------------------------------------------------

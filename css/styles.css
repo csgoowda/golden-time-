@@ -296,67 +296,56 @@ h1, h2, h3, h4 {
 .btn-text-light:hover { color: var(--ivory); }
 
 /* =====================================================================
-   ULTRA-MINIMAL 1.3s BRAND INTRO
+   BRAND VIDEO INTRO (Desktop & Mobile)
    ===================================================================== */
 #brand-intro {
   position: fixed;
   inset: 0;
   z-index: 9999;
-  background-color: var(--espresso-deep);
+  background: linear-gradient(180deg, #f4f0e5 0%, #ede6d6 100%);
   display: none;
   align-items: center;
   justify-content: center;
-  padding: 1.5rem;
+  padding: 0;
+  overflow: hidden;
   transition: opacity 0.55s var(--ease), visibility 0.55s;
 }
 #brand-intro.is-visible { display: flex; }
 #brand-intro.is-leaving { opacity: 0; visibility: hidden; pointer-events: none; }
 
-.intro-inner { width: min(560px, 100%); text-align: center; }
-.intro-mask { overflow: hidden; }
-.intro-wordmark {
-  font-family: var(--font-serif);
-  font-size: clamp(1.65rem, 4.4vw, 2.85rem);
-  color: var(--ivory);
-  letter-spacing: -0.02em;
-  animation: introRise 0.75s var(--ease) forwards;
-}
-@keyframes introRise {
-  from { transform: translateY(100%); opacity: 0; }
-  to { transform: translateY(0); opacity: 1; }
-}
-.intro-track {
+.intro-video {
   width: 100%;
-  height: 1px;
-  background: rgba(255, 252, 247, 0.16);
-  margin-top: 1.25rem;
-  overflow: hidden;
-}
-.intro-fill {
   height: 100%;
-  width: 100%;
-  background: var(--gold);
-  transform-origin: left center;
-  transform: scaleX(0);
-  animation: introFill 1.2s var(--ease) forwards;
+  object-fit: contain;
+  display: block;
+  pointer-events: none;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 95%, transparent 100%);
+  mask-image: linear-gradient(to bottom, transparent 0%, #000 5%, #000 95%, transparent 100%);
 }
-@keyframes introFill { to { transform: scaleX(1); } }
 
 .intro-skip {
   position: absolute;
-  bottom: 1.5rem;
-  right: 1.5rem;
-  background: none;
-  border: 1px solid rgba(255, 252, 247, 0.28);
-  color: rgba(255, 252, 247, 0.85);
-  font-size: 0.66rem;
+  bottom: max(1.25rem, env(safe-area-inset-bottom, 0px));
+  right: 1.25rem;
+  z-index: 2;
+  background: rgba(255, 252, 247, 0.88);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(69, 56, 47, 0.25);
+  border-radius: 999px;
+  color: var(--espresso-deep);
+  font-size: 0.7rem;
   font-weight: 600;
-  letter-spacing: 0.16em;
+  letter-spacing: 0.14em;
   text-transform: uppercase;
-  padding: 0.5rem 1rem;
+  padding: 0.55rem 1.1rem;
   cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
 }
-.intro-skip:hover { border-color: var(--gold); color: var(--beige); }
+.intro-skip:hover {
+  border-color: var(--gold);
+  background: var(--white);
+}
 
 /* =====================================================================
    COMPACT ANNOUNCEMENT BAR + STICKY IVORY HEADER

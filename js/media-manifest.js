@@ -1,11 +1,11 @@
 /* Media manifest — direct links to assets/media/ */
 window.MEDIA_MANIFEST = {
   "version": 1,
-  "generatedAt": "2027-01-01T01:11:51.000Z",
+  "generatedAt": "2027-01-01T02:22:27.000Z",
   "cdnBaseUrl": "",
   "stats": {
-    "totalFiles": 77,
-    "readyFiles": 77,
+    "totalFiles": 79,
+    "readyFiles": 79,
     "errorFiles": 0,
     "processedThisRun": 0,
     "skippedThisRun": 77,
@@ -3325,6 +3325,76 @@ window.MEDIA_MANIFEST = {
       "previewUrl": "assets/media/virtual-tour/thumbnails/05-parking-arrival.webp",
       "videoUrl": null,
       "meta": {}
+    },
+    {
+      "id": "intro:Golden_logo_reveal_animation_window.mp4",
+      "relPath": "intro/Golden_logo_reveal_animation_window.mp4",
+      "filename": "Golden_logo_reveal_animation_window.mp4",
+      "section": "intro",
+      "kind": "video",
+      "format": "mp4",
+      "ext": "mp4",
+      "size": 1755364,
+      "optimizedSize": 1755364,
+      "width": 1280,
+      "height": 720,
+      "duration": 5.03,
+      "status": "ready",
+      "error": null,
+      "encoder": null,
+      "outputs": [
+        "assets/media/intro/Golden_logo_reveal_animation_window.mp4"
+      ],
+      "previewUrl": "assets/media/intro/Golden_logo_reveal_animation_window.mp4",
+      "videoUrl": "assets/media/intro/Golden_logo_reveal_animation_window.mp4",
+      "meta": {}
+    },
+    {
+      "id": "intro:Golden_logo_reveal_animation_phone.mp4",
+      "relPath": "intro/Golden_logo_reveal_animation_phone.mp4",
+      "filename": "Golden_logo_reveal_animation_phone.mp4",
+      "section": "intro",
+      "kind": "video",
+      "format": "mp4",
+      "ext": "mp4",
+      "size": 3674175,
+      "optimizedSize": 3674175,
+      "width": 1080,
+      "height": 1920,
+      "duration": 5.01,
+      "status": "ready",
+      "error": null,
+      "encoder": null,
+      "outputs": [
+        "assets/media/intro/Golden_logo_reveal_animation_phone.mp4"
+      ],
+      "previewUrl": "assets/media/intro/Golden_logo_reveal_animation_phone.mp4",
+      "videoUrl": "assets/media/intro/Golden_logo_reveal_animation_phone.mp4",
+      "meta": {}
     }
-  ]
+  ],
+  "intro": {
+    "window": {
+      "id": "intro:Golden_logo_reveal_animation_window.mp4",
+      "relPath": "intro/Golden_logo_reveal_animation_window.mp4",
+      "type": "video",
+      "src": "assets/media/intro/Golden_logo_reveal_animation_window.mp4",
+      "videoSrc": "assets/media/intro/Golden_logo_reveal_animation_window.mp4",
+      "title": "Desktop Intro Reveal",
+      "width": 1280,
+      "height": 720,
+      "duration": 5.03
+    },
+    "phone": {
+      "id": "intro:Golden_logo_reveal_animation_phone.mp4",
+      "relPath": "intro/Golden_logo_reveal_animation_phone.mp4",
+      "type": "video",
+      "src": "assets/media/intro/Golden_logo_reveal_animation_phone.mp4",
+      "videoSrc": "assets/media/intro/Golden_logo_reveal_animation_phone.mp4",
+      "title": "Mobile Intro Reveal",
+      "width": 1080,
+      "height": 1920,
+      "duration": 5.01
+    }
+  }
 };
